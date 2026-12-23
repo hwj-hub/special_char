@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#6741d9">
+<title>특수문자 모음 · 하트·화살표·당구장 표시·텍스트 이모티콘 복사, 키보드 단축키 표 (무료)</title>
+<meta name="description" content="누르면 바로 복사되는 특수문자 모음이에요. 하트, 별, 화살표, 가운뎃점, 당구장 표시, 동그라미 숫자, 텍스트 이모티콘과 이모지를 우리말로 찾고, ㅁ+한자 단축키가 몇 번인지도 바로 알려 줘요. 여러 개 모아 복사, 문구 꾸미기, 공백 문자, 단축키 표 A4 인쇄까지. 설치·가입 없이 무료.">
+<meta property="og:title" content="특수문자 모음 — 우리말로 찾고, 누르면 복사">
+<meta property="og:description" content="하트·별·화살표·당구장 표시·텍스트 이모티콘 1,200가지. 키보드 단축키 번호까지.">
+<meta property="og:type" content="website">
+<!-- 링크 미리보기 그림: 스크래퍼는 절대 주소만 읽으므로 배포 주소로 적는다. 그림은 make_thumbnail.py 가 만든 og-image.png(1200×630) -->
+<meta property="og:image" content="https://hwj-hub.github.io/special_char/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="특수문자 모음 — 하트와 별, 화살표가 놓인 글쇠와 복사 완료 표시">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236741d9'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Arial,sans-serif' font-weight='700' fill='%23fff' text-anchor='middle'%3E%E2%80%BB%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  color-scheme:light dark;
+  --bg:#f6f4fc; --card:#fff; --card2:#f9f7fe; --fg:#1f1a33; --muted:#5f5877; --line:#e0daf0;
+  --accent:#6741d9; --accent2:#c2255c; --afg:#fff;
+  --ok:#0f766e; --okbg:#e6f3f1; --warn:#b45309; --warnbg:#fef4e6; --danger:#c81e1e; --dangerbg:#fdecec;
+  --shadow:0 1px 2px rgba(18,28,52,.05),0 8px 24px -14px rgba(18,28,52,.32);
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+ :root{
+  --bg:#110e1c; --card:#1c182b; --card2:#161223; --fg:#f0edf9; --muted:#b3abc9; --line:#373050;
+  --accent:#bba6ff; --accent2:#ff9dbd; --afg:#1c1038;
+  --ok:#34d399; --okbg:#0f2a22; --warn:#fbbf24; --warnbg:#2a2110; --danger:#f87171; --dangerbg:#2c1414;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -16px rgba(0,0,0,.8);
+ }
+}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",Roboto,sans-serif;
+  -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px calc(70px + env(safe-area-inset-bottom))}
+.hide{display:none !important}
+.nw{white-space:nowrap}
+
+/* ══ 광고 슬롯 ══ 자리만 비워 두고 화면 폭에 맞는 크기를 AD 가 채운다.
+   크기를 미리 잡아 두어 광고가 늦게 떠도 화면이 밀리지 않는다(애드핏: 광고 공간은 고정되어야 함) */
+.ad-slot{display:flex;align-items:center;justify-content:center;margin:10px auto;max-width:100%}
+.ad-top{width:320px;height:50px;max-width:100%}
+.ad-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);
+  border-radius:8px;background:var(--card2);color:var(--muted);font-size:11px;letter-spacing:.08em;font-weight:600}
+/* ── 인앱 브라우저 안내 띠 ── 앱 안 WebView 는 파일을 내려받지 못한다 */
+.iabar{display:none;align-items:center;gap:10px;margin:10px 0 0;padding:11px 12px;border-radius:12px;
+  background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 34%,transparent);line-height:1.5}
+body.inapp .iabar{display:flex}
+.iabar .ia-t{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--fg)}
+.iabar .ia-t small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.iabar .ia-go{flex:0 0 auto;font:inherit;font-size:12.5px;font-weight:800;color:#fff;border:0;border-radius:999px;
+  padding:9px 14px;min-height:38px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+@media (prefers-color-scheme:dark){.iabar .ia-go{color:var(--afg)}}
+/* 닫기는 휴대폰에서 누르기 쉽게 36px(터치 대상 최소) */
+.iabar .ia-x{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;
+  color:var(--muted);font:inherit;font-size:12px;line-height:1;cursor:pointer}
+/* ── 앱 안에서 열었을 때 막는 창 ── 토스트(z-index 99)보다는 아래에 둔다 */
+.iamodal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:18px;
+  background:rgba(8,14,20,.72);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+body.ia-lock{overflow:hidden}
+body.ia-lock .iamodal{display:flex}
+body.ia-lock .wrap{pointer-events:none}
+.iasheet{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  width:100%;max-width:420px;max-height:92vh;overflow:auto;padding:22px 18px 16px;text-align:center}
+.iasheet .iaic{font-size:34px;line-height:1;margin-bottom:10px}
+.iasheet h2{font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin:0 0 10px;line-height:1.45}
+.iap{font-size:13.5px;font-weight:600;color:var(--muted);line-height:1.7;margin:0 0 14px}
+.iap b{color:var(--fg);font-weight:800}
+.iasteps{text-align:left;margin:0 0 16px;padding:12px 14px 12px 32px;border-radius:12px;background:var(--card2);
+  font-size:13px;font-weight:600;color:var(--muted);line-height:1.7}
+.iasteps li+li{margin-top:5px}
+.iasteps b{color:var(--fg);font-weight:800}
+.iabtn{display:block;width:100%;font:inherit;font-size:15px;font-weight:800;color:#fff;border:0;border-radius:12px;
+  padding:14px;min-height:52px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.iabtn{color:var(--afg)}}
+.iafine{margin:12px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.6}
+.iafine button{font:inherit;font-size:12px;font-weight:700;color:var(--muted);background:none;border:0;padding:6px 8px;
+  text-decoration:underline;cursor:pointer;min-height:36px}
+.dwarn{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--warnbg);font-size:12.5px;font-weight:700;line-height:1.6}
+/* 문장 속 단추라 줄 높이는 그대로 두고(음수 여백) 누르는 면만 넓힌다 */
+.dwarn button{font:inherit;font-size:12.5px;font-weight:800;color:var(--accent);background:none;border:0;padding:9px 2px;margin:-9px 0;
+  text-decoration:underline;cursor:pointer}
+.ad-lab{display:block;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--muted);opacity:.7;margin:12px 0 -4px}
+body.no-ad .ad-slot,.ad-none{display:none !important}
+/* PC 옆 칸 맨 위 320×50 (좁은 화면에서는 숨긴다) */
+@media (max-width:979px){#ad-side{display:none}}
+@media (min-width:980px){#ad-side{margin:14px auto 0}}
+
+/* ── 하단 오버형 ── 콘텐츠를 가리지 않도록 본문 아래 여백을 같이 늘린다(애드핏: 콘텐츠를 덮는 배치 금지).
+   표를 보거나 문제를 푸는 중에는 띄우지 않는다 — 핵심 행동 중 광고 노출 금지 조항 */
+#anchor{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:center;
+  background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 22px -14px rgba(0,0,0,.55);
+  padding:8px 4px calc(8px + env(safe-area-inset-bottom));transform:translateY(120%);
+  /* 내려가 있어도 「광고」 라벨(top:-11px)과 닫기(top:-38px)는 바 위쪽에 붙어 있어 화면에 걸쳐 보인다 → 통째로 감춘다.
+     미끄러져 내려간 뒤(.22s) 감추고, 올라올 때는 바로 보이게 한다.
+     ins 는 바가 올라온 뒤에 preload 로 만들므로 애드핏 보임 검사와는 무관하다 */
+  visibility:hidden;pointer-events:none;transition:transform .22s,visibility 0s linear .22s}
+#anchor.on{transform:none;visibility:visible;pointer-events:auto;transition:transform .22s,visibility 0s}
+#anchor .ad-slot{margin:0}
+#anchor .amk{position:absolute;left:10px;top:-11px;font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--muted);
+  background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px;line-height:15px}
+/* 닫기는 광고 영역 밖에 둔다 — 광고 안에 닫기 버튼을 넣는 것은 금지(오클릭 방지) */
+#anchor .axl{position:absolute;right:6px;top:-38px;width:36px;height:36px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:13px;line-height:1;box-shadow:var(--shadow)}
+#anchor .axl::before{content:'';position:absolute;inset:-6px}
+body.anch .wrap{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+body.anch #toast{bottom:calc(118px + env(safe-area-inset-bottom))}
+@media (min-width:980px){#anchor{display:none}}
+
+/* ── 저장 완료 카드 ── 화면을 덮지 않고 본문 흐름 안에 펼친다(애드핏: 콘텐츠를 덮거나 가리는 영역에 광고 배치 금지) */
+#doneCard{border-color:color-mix(in srgb,var(--ok) 40%,var(--line))}
+#doneCard .ad-lab{margin-top:16px}
+.dmsg{margin:0 0 10px;font-size:14px;font-weight:700;line-height:1.6}
+.dsteps{margin:0;padding:0 0 0 20px;font-size:13px;font-weight:600;line-height:1.75;color:var(--muted)}
+.dsteps b{color:var(--fg);font-weight:800}
+
+
+/* ══════════ 머리 ══════════ */
+header{text-align:center;padding:16px 0 2px}
+.logo{display:inline-flex;align-items:center;gap:10px;margin:0;font-size:23px;font-weight:800;letter-spacing:-.02em}
+.logo .ico{color:var(--afg);width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+.tag{margin:6px 0 0;font-size:13.5px;font-weight:600;color:var(--muted)}
+.tag b{color:var(--fg)}
+
+/* ══════════ 틀 ══════════ */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:6px}
+@media (min-width:980px){.grid{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+  .side{position:sticky;top:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;margin:0 0 14px}
+@media (min-width:600px){.card{padding:22px 22px}}
+.card h2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.card h3{font-size:15px;font-weight:800;margin:18px 0 8px}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+
+/* ══════════ 단추 ══════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14.5px;font-weight:800;
+  min-height:46px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.btn:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.btn.pri{border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.btn.pri{color:var(--afg)}}
+.btn.big1{width:100%;min-height:54px;font-size:16.5px}
+.btn:focus-visible,.opt:focus-visible,.mini:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:2px}
+.mini{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+  padding:6px 12px;min-height:36px;cursor:pointer}
+/* ══════════ 안내 글 ══════════ */
+#info .card p,#info .card li{font-size:14.5px;line-height:1.8}
+#info .card p{margin:0 0 10px}
+#info ul,#info ol{padding-left:20px;margin:0 0 10px}
+.tbl{overflow-x:auto;margin:0 0 12px}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.6}
+.tbl th{background:var(--card2);font-weight:800;white-space:nowrap}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-size:15px;font-weight:800;padding:10px 0;min-height:44px;line-height:1.5}
+.faq details p{margin:0 0 10px;font-size:14px;line-height:1.8;color:var(--muted);font-weight:600}
+.rel{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{display:inline-flex;align-items:center;min-height:40px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card2);color:var(--fg);font-size:13.5px;font-weight:700;text-decoration:none}
+.rel a:hover{border-color:var(--accent)}
+footer{text-align:center;font-size:12px;font-weight:600;color:var(--muted);padding:6px 0 18px;line-height:1.7}
+
+#toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:99;max-width:min(92vw,460px);
+  padding:11px 16px;border-radius:12px;background:#1f1b17;color:#fff;font-size:13.5px;font-weight:700;line-height:1.5;
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media print{.ad-slot,#anchor,.iabar,header .tag,.actions,.side,#info,footer{display:none !important}}
+
+/* ══════════ 고르는 칸 ══════════ */
+.fld{margin:0 0 16px;min-width:0}
+.fl{display:block;font-size:13.5px;font-weight:800;margin:0 0 7px}
+.fl em{font-style:normal;font-weight:600;color:var(--muted);font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:13.5px;font-weight:700;min-height:42px;padding:7px 13px;
+  border-radius:999px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer;line-height:1.25}
+.chip i{font-style:normal;font-size:17px;line-height:1;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.chip:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.chip.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--card))}
+.chip:focus-visible,.cp:focus-visible,.el:focus-visible,.qo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.inp{display:block;margin:0 0 16px}
+.inp span{display:block;font-size:13.5px;font-weight:800;margin:0 0 6px}
+.inp span em{font-style:normal;font-weight:600;color:var(--muted);font-size:12px}
+.inp input,.inp textarea,.nbox input{width:100%;font:inherit;font-size:16px;font-weight:600;min-height:46px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg)}
+.inp textarea{min-height:92px;resize:vertical;display:block}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)!important}
+.row2{display:grid;grid-template-columns:minmax(0,1fr);gap:0 12px}
+@media (min-width:560px){.row2{grid-template-columns:2fr 1fr}}
+.nbox{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.nbox label{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700}
+.nbox input{width:84px;min-height:42px;text-align:center}
+.btn:disabled,.mini:disabled{opacity:.45;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.actions .btn{flex:1 1 140px}
+
+
+/* ══════════ 찾기 ══════════ */
+.sbox{position:relative;margin:0 0 8px}
+.sbox input{width:100%;font:inherit;font-size:17px;font-weight:700;min-height:54px;padding:10px 48px 10px 46px;border-radius:14px;border:2px solid var(--accent);background:var(--card);color:var(--fg)}
+.sbox input::-webkit-search-cancel-button{display:none}
+.sbox .mg{position:absolute;left:15px;top:0;height:54px;display:flex;align-items:center;font-size:19px}
+.sbox button{position:absolute;right:6px;top:6px;width:42px;height:42px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:15px;cursor:pointer}
+.hint{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px}
+.hint::-webkit-scrollbar,#cats::-webkit-scrollbar{display:none}
+.hint button{flex:none}
+#cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 12px;padding:2px 16px}
+#cats .chip{flex:none}
+@media (min-width:760px){#cats{flex-wrap:wrap;margin:0 0 14px;padding:0}.hint{flex-wrap:wrap}}
+.gh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;font-size:15px;font-weight:800}
+.gh small{font-size:12.5px;font-weight:700;color:var(--muted)}
+.sf{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:13px;font-weight:700;cursor:pointer}
+.sf input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+#grid{display:grid;gap:6px;grid-auto-flow:dense}
+.sy{font-family:"Segoe UI Symbol","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;
+  font-size:24px;line-height:1.1;min-height:50px;padding:2px 4px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer;
+  white-space:pre;overflow:hidden;word-break:normal;overflow-wrap:normal}
+.sy.t{font-size:16px}
+.sy:hover{border-color:var(--accent)}
+.sy.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card));box-shadow:inset 0 0 0 1px var(--accent)}
+.sy.no{opacity:.35}
+.sy:focus-visible,.dl:focus-visible,.bl:focus-visible,.kr button:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.empty{padding:26px 12px;text-align:center;font-size:14.5px;font-weight:700;color:var(--muted);background:var(--card2);border-radius:14px}
+.non{margin:10px 0 0;font-size:12.5px;font-weight:600;color:var(--muted)}
+#dock{position:sticky;bottom:8px;z-index:20;margin:14px -6px -6px;padding:10px;border-radius:16px;background:var(--card);border:1.5px solid color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 10px 30px -12px rgba(40,20,90,.5)}
+.dk1{display:flex;align-items:center;gap:10px}
+#dg{flex:none;width:56px;height:56px;border-radius:13px;border:0;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--afg);font:inherit;font-family:"Segoe UI Symbol","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:30px;line-height:1;cursor:pointer;white-space:pre;overflow:hidden;padding:0}
+#dg.t{font-size:15px}
+.dt{flex:1 1 auto;min-width:0;line-height:1.4}
+.dt b{display:block;font-size:14.5px;font-weight:800}
+.dt span#dk{display:block;font-size:13.5px;font-weight:800;color:var(--accent)}
+#dc{display:flex;flex-wrap:wrap;gap:0 10px;font-size:11.5px;font-weight:700;color:var(--muted)}
+#dc .ok{color:var(--ok)}
+#dF{flex:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--accent);font-size:20px;cursor:pointer;line-height:1}
+#dk2{display:flex;gap:6px;margin-top:9px}
+#dk2 input{flex:1 1 auto;min-width:0;font:inherit;font-size:17px;font-weight:700;min-height:46px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg)}
+#dk2 .btn{flex:none;padding:8px 14px}
+/* ══════════ 문구 꾸미기 ══════════ */
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:-8px 0 14px}
+#dcL{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){#dcL{grid-template-columns:1fr 1fr}}
+.dl{display:flex;align-items:center;gap:8px;text-align:left;font:inherit;min-height:50px;padding:9px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer;position:relative}
+.dl:hover,.bl:hover{border-color:var(--accent)}
+.dl span{flex:1 1 auto;min-width:0;white-space:pre-wrap;font-size:15.5px;font-weight:600;line-height:1.45;font-family:"Malgun Gothic","Segoe UI Symbol","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.dl em{flex:0 0 84px;font-style:normal;font-size:12px;font-weight:700;color:var(--muted);line-height:1.35}
+.dl b,.bl em{flex:none;font-style:normal;font-size:12.5px;font-weight:800;color:var(--accent)}
+/* ══════════ 공백 문자 ══════════ */
+#blL{display:grid;gap:7px;margin-top:12px}
+.bl{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;font:inherit;padding:10px 12px;min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.bl b{display:block;font-size:14px;font-weight:800}
+.bl small{display:block;font-size:12px;font-weight:600;color:var(--muted);line-height:1.45}
+/* ══════════ 단축키 표 ══════════ */
+#kK .chip{min-width:44px;padding:7px 10px;font-size:16px}
+#kN{margin:14px 0 8px;font-size:14px;font-weight:600}
+#kN b{color:var(--accent);font-weight:800}
+.kr{display:grid;grid-template-columns:34px repeat(9,minmax(0,1fr));gap:4px;margin:0 0 4px;align-items:stretch}
+.kp{display:flex;align-items:center;font-size:12px;font-weight:800;color:var(--muted)}
+.kr button{position:relative;font-family:"Malgun Gothic","Segoe UI Symbol","Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:18px;line-height:1;min-height:52px;padding:14px 0 2px;border-radius:9px;border:1px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.kr button.s{font-size:10px}
+.kr button:hover{border-color:var(--accent)}
+.kr i{position:absolute;left:0;right:0;top:4px;font-style:normal;font-size:10.5px;font-weight:800;color:var(--accent);line-height:1}
+#keyCard .actions{margin-top:14px}
+.disc{margin:10px 0 0;font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.6}
+kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 7px;border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;background:var(--card2);line-height:1.6;white-space:nowrap}
+/* 안내는 위쪽에 — 아래에 붙어 다니는 고른 문자 칸을 가리지 않게 */
+#toast,body.anch #toast{bottom:auto;top:calc(14px + env(safe-area-inset-top));transform:translate(-50%,-20px)}
+#toast.show{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- 인앱 브라우저 안내 띠 -->
+<div class="iabar" id="iabar" role="note">
+  <div class="ia-t"><span id="iaMsg">앱 안에서는 표 저장이 안 될 수 있어요.</span><small id="iaSub">찾기와 복사는 그대로 돼요.</small></div>
+  <button class="ia-go" id="iaGo" type="button">다른 브라우저로 열기</button>
+  <button class="ia-x" id="iaX" type="button" aria-label="안내 닫기">✕</button>
+</div>
+<!-- 광고 자리 ① 맨 위 · 320×50 (모바일·PC 같은 크기) -->
+<div class="ad-slot ad-top" id="ad-top"></div>
+
+<header>
+  <h1 class="logo"><span class="ico" aria-hidden="true">※</span>특수문자 모음</h1>
+  <p class="tag">우리말로 찾고 <b>누르면 복사</b> · 키보드 <b>단축키 번호</b>까지</p>
+</header>
+
+<div class="grid">
+<main id="main">
+  <!-- ══════════ 찾기 ══════════ -->
+  <section class="card" id="findCard">
+    <div class="sbox"><span class="mg" aria-hidden="true">🔍</span><input id="sIn" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="30" aria-label="특수문자 찾기" placeholder="하트, 화살표, 당구장, 제곱"><button id="sX" class="hide" type="button" aria-label="찾는 말 지우기">✕</button></div>
+    <div class="hint" id="sH"><button class="mini" type="button">하트</button><button class="mini" type="button">당구장</button><button class="mini" type="button">가운뎃점</button><button class="mini" type="button">체크</button><button class="mini" type="button">제곱미터</button><button class="mini" type="button">동그라미 숫자</button><button class="mini" type="button">고양이</button><button class="mini" type="button">구분선</button></div>
+    <div class="chips" id="cats"></div>
+    <div class="gh"><span id="gT"></span><small id="gN"></small><label class="sf"><input type="checkbox" id="safe">기본 문자만</label></div>
+    <div id="grid"></div>
+    <p class="empty hide" id="empty"></p>
+    <p class="non hide" id="noN"></p>
+    <div class="fld" style="margin:16px 0 0"><span class="fl">문자를 누르면</span><div class="chips" id="md"><button class="chip" type="button" data-v="one">바로 복사</button><button class="chip" type="button" data-v="many">여러 개 모아 쓰기</button></div></div>
+    <div id="dock">
+      <div class="dk1"><button id="dg" type="button" aria-label="고른 문자 다시 복사"></button><div class="dt" aria-live="polite"><b id="dn"></b><span id="dk"></span><div id="dc"></div></div><button id="dF" type="button"></button></div>
+      <div id="dk2" class="hide"><input id="col" type="text" autocomplete="off" spellcheck="false" aria-label="모아 쓰는 칸" placeholder="누른 문자가 쌓여요"><button class="btn pri" id="cC" type="button">복사</button><button class="btn" id="cX" type="button" aria-label="모은 글 지우기">✕</button></div>
+    </div>
+  </section>
+
+  <!-- ══════════ 문구 꾸미기 ══════════ -->
+  <section class="card" id="decoCard">
+    <h2>🎀 문구 꾸미기</h2>
+    <label class="inp"><span>꾸밀 말</span><input id="dcIn" type="text" autocomplete="off" maxlength="40" value="생일 축하해"></label>
+    <div class="pre" id="dcP"></div>
+    <div class="chips" id="dcK" style="margin:0 0 12px"></div>
+    <div id="dcL"></div>
+  </section>
+
+  <!-- ══════════ 단축키 표 ══════════ -->
+  <section class="card" id="keyCard">
+    <h2>⌨️ 자음 + 한자 단축키 표</h2>
+    <div class="chips" id="kK"></div>
+    <p id="kN"></p>
+    <div id="kT"></div>
+    <div class="actions"><button class="btn pri" id="btnPdf" type="button">⬇️ A4 한 장 PDF 저장</button><button class="btn" id="btnPng" type="button">⬇️ 그림으로 저장</button></div>
+    <p class="disc">윈도에 들어 있는 한글 입력기의 순서예요. 저장하는 표에는 자주 쓰는 자음 10개(ㄱㄴㄷㄹㅁㅅㅇㅈㅊㅎ)가 들어가요.</p>
+  </section>
+
+  <!-- 광고 자리 ③ 완료 카드 · 300×250 — 저장한 뒤에만 본문에 펼친다(화면을 덮지 않는다) -->
+  <section class="card hide" id="doneCard" aria-live="polite">
+    <h2><span>✅ 저장 완료</span><button class="mini" id="doneX" type="button">닫기</button></h2>
+    <p class="dmsg" id="doneMsg"></p>
+    <ol class="dsteps" id="doneSteps"></ol>
+    <div class="dwarn hide" id="doneInapp">앱 안에서는 저장이 안 될 수 있어요. <button type="button" id="doneGo">다른 브라우저로 열기</button></div>
+    <div id="doneAd"><span class="ad-lab">광고</span><div class="ad-slot" id="ad-done"></div></div>
+  </section>
+</main>
+
+<aside class="side">
+  <!-- 광고 자리 ② PC 옆 칸 맨 위 · 320×50 (휴대폰에서는 숨김) -->
+  <div class="ad-slot" id="ad-side"></div>
+  <!-- ══════════ 공백 문자 ══════════ -->
+  <section class="card" id="blankCard">
+    <h2>⬜ 안 보이는 공백 문자</h2>
+    <div class="chips" id="blN"></div>
+    <div id="blL"></div>
+    <p class="disc">이름 칸을 비워 두지 못하게 막아 둔 곳도 있어요. 그 서비스의 규칙을 먼저 확인하세요.</p>
+  </section>
+</aside>
+</div>
+
+<div id="info">
+<section class="card" id="guide">
+  <h2>키보드로 특수문자 넣는 법</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>기기</th><th>누르는 순서</th><th>알아 둘 점</th></tr></thead>
+    <tbody>
+      <tr><td><b>윈도 PC</b></td><td>한글 자음 <kbd>ㅁ</kbd> → <kbd>한자</kbd> → 번호</td><td>자음을 친 직후에 눌러야 해요. 한자 키가 없는 노트북은 오른쪽 <kbd>Ctrl</kbd>을 눌러 보세요.</td></tr>
+      <tr><td><b>윈도 이모지</b></td><td><kbd>윈도 키</kbd> + <kbd>.</kbd> (마침표)</td><td>이모지와 기호를 고르는 작은 창이 떠요.</td></tr>
+      <tr><td><b>맥</b></td><td><kbd>control</kbd> + <kbd>command</kbd> + <kbd>스페이스</kbd></td><td>문자 뷰어에서 이름으로 찾을 수 있어요.</td></tr>
+      <tr><td><b>워드</b></td><td>203B 입력 → <kbd>Alt</kbd> + <kbd>X</kbd></td><td>「U+」 뒤의 네 자리를 치고 누르면 문자로 바뀌어요.</td></tr>
+      <tr><td><b>휴대폰</b></td><td>자판의 기호 단추 → 다음 쪽</td><td>자주 쓰는 것은 자판 설정의 「단축어」나 「텍스트 대치」에 등록해 두면 편해요.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>외워 두면 편한 다섯 가지</h3>
+  <ul>
+    <li><b>※ 당구장 표시</b> — ㅁ → 한자 → 6번</li>
+    <li><b>★ 검은 별</b> — ㅁ → 한자 → 8번</li>
+    <li><b>· 가운뎃점</b> — ㄱ → 한자 → 2쪽 8번</li>
+    <li><b>→ 오른쪽 화살표</b> — ㅁ → 한자 → 3쪽 2번</li>
+    <li><b>① 동그라미 숫자</b> — ㅇ → 한자 → 3쪽 9번</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>특수문자가 네모(□)로 깨져 보일 때</h2>
+  <p>글자는 제대로 갔는데 받은 기기에 그 모양이 없어서 생기는 일이에요. 문자 메시지, 오래된 프로그램, 파일 이름처럼 낯선 곳에 쓸 때는 <b>「기본 문자만」</b>을 켜고 고르세요. 한글 완성형 표준(KS X 1001)에 든 문자라 웬만한 한글 기기에서 보여요.</p>
+  <ul>
+    <li>♡ ★ ※ → ① 「」 ㎡ 같은 문자는 기본 문자예요.</li>
+    <li>✿ ʚɞ ❥ 같은 장식 문자와 새로 나온 이모지는 기기마다 다르게 보이거나 빠질 수 있어요.</li>
+    <li>♥ ▶ ☎ 는 앱에 따라 색이 든 이모지로 바뀌기도 해요.</li>
+    <li>은행 이체 메모나 회원 이름에는 특수문자를 아예 못 쓰는 곳도 있어요.</li>
+  </ul>
+</section>
+
+<section class="card faq">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>눌렀는데 복사가 안 돼요.</summary>
+    <p>앱 안에서 열린 화면은 복사를 막기도 해요. 아래 고른 문자 칸을 한 번 더 눌러 보고, 그래도 안 되면 크롬이나 사파리에서 열어 주세요.</p></details>
+  <details><summary>당구장 표시 ※의 진짜 이름은 뭔가요?</summary>
+    <p>참고표예요. 덧붙이는 설명이나 주의할 점 앞에 써요. 당구장 간판에서 자주 보인다고 해서 당구장 표시라는 별명으로 더 알려졌어요.</p></details>
+  <details><summary>가운뎃점이 여러 개 나오는데 무엇을 써야 하나요?</summary>
+    <p>한글 문서에는 맨 앞의 가운뎃점(·)을 쓰면 돼요. 아래아(ㆍ)는 모양만 비슷한 옛한글 글자라서 검색할 때 다른 글자로 다뤄질 수 있어요.</p></details>
+  <details><summary>동그라미 숫자는 몇 번까지 있나요?</summary>
+    <p>①부터 ㊿까지 50개예요. 한자 키로는 ⑮까지만 나오고, 21번부터는 기기에 따라 안 보일 수 있어요. 51부터는 글자가 따로 없어서 문서 편집기의 원 문자 기능을 써야 해요.</p></details>
+  <details><summary>즐겨찾기는 어디에 저장되나요?</summary>
+    <p>지금 쓰는 브라우저 안에만 남아요. 다른 기기와 이어지지 않고, 방문 기록을 지우면 함께 사라질 수 있어요.</p></details>
+  <details><summary>비밀번호에 넣어도 되나요?</summary>
+    <p>권하지 않아요. 다른 기기에서 같은 문자를 치지 못해 로그인을 못 할 수 있어요. 비밀번호에는 자판에 있는 ! @ # 같은 기호를 쓰세요.</p></details>
+</section>
+
+<section class="card">
+  <h2>같이 보면 좋은 도구</h2>
+  <div class="rel"><a href="https://hwj-hub.github.io/nickname_maker/" target="_blank" rel="noopener">닉네임 생성기</a><a href="https://hwj-hub.github.io/cursive_converter/" target="_blank" rel="noopener">영어 필기체 변환기</a><a href="https://hwj-hub.github.io/emoticon_maker/" target="_blank" rel="noopener">이모티콘 만들기</a><a href="https://hwj-hub.github.io/roman_numeral/" target="_blank" rel="noopener">로마숫자 변환기</a><a href="https://hwj-hub.github.io/morse_code/" target="_blank" rel="noopener">모스부호 변환기</a><a href="https://hwj-hub.github.io/keyboard_test/" target="_blank" rel="noopener">키보드 테스트</a></div>
+</section>
+</div>
+
+<footer>특수문자 모음 · 무료 · 회원가입 없음 · 적은 내용은 서버로 보내지 않습니다<br>단축키 번호는 윈도 11에 들어 있는 한글 입력기 순서를 따랐고, 보이는 모양은 기기의 글꼴에 따라 다릅니다.</footer>
+</div>
+
+<!-- 앱 안(네이버·카카오톡 등) 안내 창 -->
+<div class="iamodal" id="iaModal" role="dialog" aria-modal="true" aria-labelledby="iaTitle">
+  <div class="iasheet">
+    <div class="iaic">📱</div>
+    <h2 id="iaTitle">앱 안에서는 저장이 안 될 수 있습니다</h2>
+    <p class="iap" id="iaDesc"></p>
+    <ol class="iasteps" id="iaSteps"></ol>
+    <button class="iabtn" id="iaGo2" type="button">크롬에서 열기</button>
+    <p class="iafine"><button type="button" id="iaStay">그냥 볼게요</button></p>
+  </div>
+</div>
+<!-- 광고 자리 ④ 하단 오버형 · 320×50 — 아래쪽 안내 글을 읽는 구간에서만 올라온다 -->
+<div id="anchor"><span class="amk">광고</span><div class="ad-slot" id="ad-anchor"></div>
+  <button class="axl" id="anchorX" type="button" aria-label="광고 닫기">✕</button></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ════════════════════════════════════════════════════════════
+   특수문자 모음 — 라이브러리 없이 순수 JS, 서버 없음
+   우리말 찾기 · 눌러 복사 · 모아 쓰기 · 문구 꾸미기 · 자음+한자 단축키 표 · 공백 문자
+   즐겨찾기와 최근에 쓴 문자는 이 브라우저(localStorage)에만 남는다
+   ════════════════════════════════════════════════════════════ */
+const $ = id => document.getElementById(id);
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ESC[c]);
+let toastT = 0;
+function toast(msg, ms) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), ms || 2600);
+}
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+
+function copyText(text, okMsg) {
+  const done = () => toast(okMsg || '복사했어요.');
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(text, done);
+}
+const canvasBlob = (cv, type, q) => new Promise((res, rej) => cv.toBlob(b => b ? res(b) : rej(new Error('toBlob')), type || 'image/png', q));
+function download(blob, name) {
+  if (IA.on) { downloadInApp(blob, name); return; }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem('special_char.' + k) || 'null'); localStorage.setItem('special_char.' + k, JSON.stringify(v)); } catch (e) { return null; } }
+
+const baseUrl = () => location.href.split('#')[0].split('?')[0];
+function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+/* gen_data.py 가 만든 자료 — 손으로 고치지 말고 data/*.txt 를 고친다
+   [갈래, 그림, 이름, 공통 찾는 말, [[문자, 이름, 더 찾는 말, 한글 완성형 표준(KS X 1001)에 있으면 1]…]] */
+const CATS = [["heart","❤️","하트","하트 하트 사랑 love heart",[["♡","빈 하트","",1],["♥","검은 하트","채운",1],["❤","굵은 하트","빨간",0],["❥","돌린 하트","",0],["❣","하트 느낌표","",0],["❦","꽃 하트","",0],["❧","돌린 꽃 하트","",0],["☙","뒤집은 꽃 하트","",0],["დ","흘려 쓴 하트","조지아 문자",0],["ღ","부드러운 하트","조지아 문자",0],["ɞ","오른쪽 날개","옆으로 누운 하트",0],["ʚ","왼쪽 날개","하트",0],["ᰔ","점 하트","",0],["ᥫ᭡","필기체 하트","끈",0],["ꕤ","네 잎 하트","꽃",0],["ఇ","말린 하트","",0],["ㅸ","옛글자 하트","순경음 비읍",1],["ლ","하트 손","조지아 문자",0],["ʚ♡ɞ","날개 달린 하트","",0],["ʚɞ","날개","나비",0],["♡₊˚","반짝이는 하트","반짝",0],["‹𝟹","작은 하트","부등호",0],["<3","자판 하트","",1]]],["star","⭐","별","별 별 star 반짝 별표",[["☆","빈 별","",1],["★","검은 별","채운",1],["✦","네 꼭지 별(채움)","별 채운 반짝",0],["✧","네 꼭지 별(빈)","별 빈 반짝",0],["✩","가는 빈 별","",0],["✪","동그라미 별","",0],["✫","가운데 빈 별","",0],["✬","가운데 검은 별","",0],["✭","테두리 검은 별","",0],["✮","굵은 테두리 별","",0],["✯","바람개비 별","",0],["✰","그림자 별","",0],["⋆","작은 별","",0],["⭑","작은 검은 별","",0],["⭒","작은 빈 별","",0],["٭","다섯 꼭지 별표","",0],["✶","여섯 꼭지 별","",0],["✷","여덟 꼭지 별","",0],["✸","굵은 여덟 꼭지 별","",0],["✹","열두 꼭지 별","",0],["✵","바람개비 여덟 꼭지 별","",0],["✴","여덟 꼭지 검은 별","",0],["❂","동그라미 여덟 꼭지 별","",0],["✡","육각별","다윗의 별",0],["✱","굵은 별표","",0],["✲","빈 별표","",0],["✳","여덟 갈래 별표","",0],["✺","열여섯 꼭지 별표","",0],["✻","눈물 별표","",0],["✼","빈 눈물 별표","",0],["❋","프로펠러 별표","",0],["＊","전각 별표","애스터리스크",1],["*","별표","애스터리스크 곱하기",1],["⁂","별표 셋","",0],["⁎","낮은 별표","",0],["⋆｡˚","반짝이 가루","",0],["⊹","반짝 십자","",0],["₊","작은 반짝 십자","아래 첨자 더하기",0],["˖","작은 십자","반짝",0],["⟡","오목한 마름모","반짝",0]]],["arrow","➡️","화살표","화살표 화살표 arrow 방향",[["→","오른쪽 화살표","",1],["←","왼쪽 화살표","",1],["↑","위쪽 화살표","",1],["↓","아래쪽 화살표","",1],["↔","양쪽 화살표","좌우",1],["↕","위아래 화살표","상하",1],["↗","오른쪽 위 화살표","대각선 상승",1],["↙","왼쪽 아래 화살표","대각선",1],["↖","왼쪽 위 화살표","대각선",1],["↘","오른쪽 아래 화살표","대각선 하락",1],["⇒","오른쪽 두 줄 화살표","",1],["⇐","왼쪽 두 줄 화살표","",0],["⇑","위쪽 두 줄 화살표","",0],["⇓","아래쪽 두 줄 화살표","",0],["⇔","양쪽 두 줄 화살표","동치",1],["⇕","위아래 두 줄 화살표","",0],["➔","굵은 오른쪽 화살표","",0],["➜","둥근 굵은 화살표","",0],["➝","뾰족한 화살표","",0],["➞","굵은 뾰족 화살표","",0],["➤","화살촉","오른쪽",0],["➥","아래로 꺾인 굵은 화살표","",0],["➦","위로 꺾인 굵은 화살표","",0],["➡","검은 오른쪽 화살표","",0],["⬅","검은 왼쪽 화살표","",0],["⬆","검은 위쪽 화살표","",0],["⬇","검은 아래쪽 화살표","",0],["↳","아래로 꺾인 오른쪽 화살표","답글 대댓글",0],["↲","아래로 꺾인 왼쪽 화살표","",0],["↱","위로 꺾인 오른쪽 화살표","",0],["↰","위로 꺾인 왼쪽 화살표","",0],["↵","엔터 화살표","줄바꿈",0],["⏎","엔터 키","리턴",0],["↪","고리 오른쪽 화살표","전달",0],["↩","고리 왼쪽 화살표","되돌리기 답장",0],["↻","시계 방향 화살표","새로고침",0],["↺","반시계 방향 화살표","되돌리기",0],["⟳","시계 방향 원 화살표","새로고침",0],["⇄","교환 화살표","오른쪽 왼쪽 환승",0],["⇅","위아래 두 화살표","정렬",0],["⇆","교환 화살표(왼쪽 먼저)","왼쪽 오른쪽 화살표",0],["⇢","점선 오른쪽 화살표","",0],["⇠","점선 왼쪽 화살표","",0],["⇨","빈 오른쪽 화살표","",0],["⇦","빈 왼쪽 화살표","",0],["⇧","빈 위쪽 화살표","시프트",0],["⇩","빈 아래쪽 화살표","",0],["⟶","긴 오른쪽 화살표","",0],["⟵","긴 왼쪽 화살표","",0],["⟷","긴 양쪽 화살표","",0],["⟹","긴 두 줄 화살표","",0],["↝","물결 화살표","오른쪽",0],["↷","위로 도는 화살표","",0],["↶","위로 도는 왼쪽 화살표","",0],["➳","깃 달린 화살표","",0],["☞","오른쪽 가리키는 손","손가락 가리키기",1],["☜","왼쪽 가리키는 손","손가락 가리키기",1],["☝","위쪽 손가락","",0],["☟","아래쪽 손가락","",0]]],["check","✅","체크·참고표","체크·참고표 체크 표시 확인",[["✓","체크 표시","체크표시 브이",0],["✔","굵은 체크 표시","체크표시",0],["☑","네모 체크","체크박스",0],["☐","빈 체크박스","네모",0],["☒","네모 엑스","체크박스",0],["✗","가위표","엑스 틀림",0],["✘","굵은 가위표","엑스 틀림",0],["✕","엑스(곱하기)","곱하기 엑스 닫기",0],["✖","굵은 엑스","곱하기",0],["※","당구장 표시(참고표)","표시 참고표 주의",1],["§","섹션 기호","조항 절 표시",1],["¶","문단 기호","단락",1],["†","칼표","십자가 각주",1],["‡","이중 칼표","각주",1],["№","넘버(번호)","넘버 번호 no",1],["⁜","점 참고표","당구장",0],["⚠","경고","주의 세모",0],["☢","방사능","",0],["☣","생물 위험","",0],["ⓘ","정보","안내 i",1],["〃","같음 표시","위와",1],["〆","마감 표시","",0],["❗","빨간 느낌표","",0],["❓","빨간 물음표","",0],["‼","느낌표 두 개","",0],["⁉","느낌표와 물음표","느낌표",0],["⁇","물음표 두 개","",0],["‽","물음느낌표","",0],["¿","거꾸로 물음표","",1],["¡","거꾸로 느낌표","",1]]],["shape","🔷","도형","도형 도형 모양",[["○","빈 동그라미","원",1],["●","검은 동그라미","원 채운",1],["◎","겹동그라미","이중 원",1],["◉","가운데 점 동그라미","",0],["⊙","점 찍은 동그라미","해",1],["◌","점선 동그라미","",0],["◯","큰 동그라미","",0],["◐","왼쪽 반 검은 동그라미","",1],["◑","오른쪽 반 검은 동그라미","",1],["◒","아래 반 검은 동그라미","",0],["◓","위 반 검은 동그라미","",0],["◔","4분의 1 동그라미","",0],["◕","4분의 3 동그라미","",0],["◖","왼쪽 반원","",0],["◗","오른쪽 반원","",0],["◦","작은 빈 동그라미","글머리",0],["•","글머리 점","불릿",0],["⦁","검은 점","글머리",0],["□","빈 네모","사각형",1],["■","검은 네모","사각형 채운",1],["▢","둥근 네모","",0],["▣","겹네모","",1],["◻","중간 빈 네모","",0],["◼","중간 검은 네모","",0],["▫","작은 빈 네모","",0],["▪","작은 검은 네모","글머리",0],["▤","가로줄 네모","",1],["▥","세로줄 네모","",1],["▦","격자 네모","",1],["▧","왼쪽 빗금 네모","",1],["▨","오른쪽 빗금 네모","",1],["▩","촘촘한 격자 네모","",1],["▒","중간 음영","네모",1],["░","옅은 음영","",0],["▓","짙은 음영","",0],["█","꽉 찬 칸","네모 막대",0],["▬","가로 막대","",0],["▰","기운 검은 막대","진행",0],["▱","기운 빈 막대","진행",0],["△","빈 세모","삼각형",1],["▲","검은 세모","삼각형 상승",1],["▽","거꾸로 빈 세모","역삼각형",1],["▼","거꾸로 검은 세모","역삼각형 하락",1],["▷","오른쪽 빈 세모","재생",1],["▶","오른쪽 검은 세모","재생",1],["◁","왼쪽 빈 세모","",1],["◀","왼쪽 검은 세모","",1],["▸","작은 오른쪽 세모","글머리",0],["▹","작은 빈 오른쪽 세모","",0],["▾","작은 아래쪽 세모","펼치기",0],["▴","작은 위쪽 세모","",0],["◢","오른쪽 아래 직각 삼각형","",0],["◣","왼쪽 아래 직각 삼각형","",0],["◤","왼쪽 위 직각 삼각형","",0],["◥","오른쪽 위 직각 삼각형","",0],["◇","빈 마름모","다이아",1],["◆","검은 마름모","다이아",1],["◈","겹마름모","다이아",1],["❖","네 조각 마름모","",0],["◊","긴 마름모","",0],["⬟","오각형","",0],["⬠","빈 오각형","",0],["⬢","육각형","벌집",0],["⬡","빈 육각형","벌집",0],["〓","굵은 등호","게다",1],["▭","직사각형","",0],["▯","세로 직사각형","",0]]],["dot","🔹","점·문장부호","가운뎃점·문장부호 문장부호 점",[["·","가운뎃점","가운데점 중점",1],["ㆍ","아래아(한글 가운데점)","아래아 가운데점 한글",1],["•","글머리 점","굵은 가운데점 불릿",0],["・","일본어 가운데점","",0],["‧","하이픈 점","",0],["∙","수학 가운데점","",0],["…","말줄임표","점 세 개 줄임표",1],["⋯","가운데 말줄임표","점 세 개",0],["‥","점 두 개","",1],["⋮","세로 점 세 개","더보기",0],["⋰","오르는 점 세 개","",0],["⋱","내리는 점 세 개","",0],["⁘","점 네 개","",0],["⁙","점 다섯 개","",0],["。","고리점","일본어 마침표",1],["、","모점","일본어 쉼표",1],["～","전각 물결표","물결",1],["~","물결표","물결 틸드",1],["〜","물결 줄표","대시",0],["∼","수학 물결","",1],["–","짧은 줄표","엔 대시",0],["—","긴 줄표","엠 대시",0],["―","가로줄 줄표","",1],["‐","하이픈","붙임표",0],["‾","윗줄","",0],["¯","짧은 윗줄","",0],["＿","전각 밑줄","",1],["′","분·피트 기호","분 프라임 피트",1],["″","초·인치 기호","초 두 줄 프라임 인치",1],["‴","세 줄 프라임","",0],["°","도(각도·온도)","도 각도 온도 동그라미",1],["˚","작은 고리","",1],["´","악센트","",1],["｀","전각 백틱","",1],["¨","두 점(움라우트)","점 움라우트",1],["¦","끊긴 세로줄","",0],["｜","전각 세로줄","",1],["∥","두 세로줄","평행",1],["／","전각 빗금","슬래시",1],["＼","전각 역빗금","역슬래시",1],["⁄","분수 빗금","",0],["＆","앤드","앰퍼샌드 그리고",1],["＠","골뱅이","앳",1],["＃","우물 정(샵)","정 샵 해시",1],["ª","위 첨자 a","서수",1],["º","위 첨자 o","서수",1]]],["bracket","〖〗","괄호·따옴표","괄호·따옴표 괄호 따옴표 인용",[["「」","낫표","홑낫표",1],["『』","겹낫표","책 제목",1],["《》","겹화살괄호","책 제목",1],["〈〉","홑화살괄호","작품 제목",1],["【】","굵은 대괄호","렌즈 괄호 제목",1],["〖〗","빈 렌즈 괄호","",0],["〔〕","거북 등딱지 괄호","",1],["［］","전각 대괄호","",1],["｛｝","전각 중괄호","",1],["（）","전각 소괄호","",1],["“”","큰따옴표","쌍따옴표",1],["‘’","작은따옴표","홑따옴표",1],["«»","겹꺾쇠","인용",0],["‹›","홑꺾쇠","인용",0],["❝❞","굵은 큰따옴표","",0],["❛❜","굵은 작은따옴표","",0],["❮❯","굵은 꺾쇠","",0],["❰❱","두꺼운 꺾쇠","",0],["⟦⟧","겹대괄호","",0],["⦅⦆","겹소괄호","",0],["⌜⌟","모서리 괄호","",0],["⌈⌉","올림 괄호","",0],["⌊⌋","내림 괄호","",0],["﹝﹞","작은 거북 괄호","",0],["꒰꒱","동글 괄호","귀여운",0],["ʕʔ","곰 귀 괄호","",0],["₍₎","아래 첨자 괄호","",0],["⁽⁾","위 첨자 괄호","",0],["˗ˏˋˎˊ˗","팡 터지는 괄호","강조",0],["＂","전각 큰따옴표","",1],["＇","전각 작은따옴표","",1]]],["number","①","원문자·숫자","원문자·숫자 원문자 동그라미 숫자",[["①","동그라미 숫자 1","원숫자 원 1번",1],["②","동그라미 숫자 2","원숫자 원 2번",1],["③","동그라미 숫자 3","원숫자 원 3번",1],["④","동그라미 숫자 4","원숫자 원 4번",1],["⑤","동그라미 숫자 5","원숫자 원 5번",1],["⑥","동그라미 숫자 6","원숫자 원 6번",1],["⑦","동그라미 숫자 7","원숫자 원 7번",1],["⑧","동그라미 숫자 8","원숫자 원 8번",1],["⑨","동그라미 숫자 9","원숫자 원 9번",1],["⑩","동그라미 숫자 10","원숫자 원 10번",1],["⑪","동그라미 숫자 11","원숫자 원 11번",1],["⑫","동그라미 숫자 12","원숫자 원 12번",1],["⑬","동그라미 숫자 13","원숫자 원 13번",1],["⑭","동그라미 숫자 14","원숫자 원 14번",1],["⑮","동그라미 숫자 15","원숫자 원 15번",1],["⑯","동그라미 숫자 16","원숫자 원 16번",0],["⑰","동그라미 숫자 17","원숫자 원 17번",0],["⑱","동그라미 숫자 18","원숫자 원 18번",0],["⑲","동그라미 숫자 19","원숫자 원 19번",0],["⑳","동그라미 숫자 20","원숫자 원 20번",0],["㉑","동그라미 숫자 21","원숫자 원 21번",0],["㉒","동그라미 숫자 22","원숫자 원 22번",0],["㉓","동그라미 숫자 23","원숫자 원 23번",0],["㉔","동그라미 숫자 24","원숫자 원 24번",0],["㉕","동그라미 숫자 25","원숫자 원 25번",0],["㉖","동그라미 숫자 26","원숫자 원 26번",0],["㉗","동그라미 숫자 27","원숫자 원 27번",0],["㉘","동그라미 숫자 28","원숫자 원 28번",0],["㉙","동그라미 숫자 29","원숫자 원 29번",0],["㉚","동그라미 숫자 30","원숫자 원 30번",0],["㉛","동그라미 숫자 31","원숫자 원 31번",0],["㉜","동그라미 숫자 32","원숫자 원 32번",0],["㉝","동그라미 숫자 33","원숫자 원 33번",0],["㉞","동그라미 숫자 34","원숫자 원 34번",0],["㉟","동그라미 숫자 35","원숫자 원 35번",0],["㊱","동그라미 숫자 36","원숫자 원 36번",0],["㊲","동그라미 숫자 37","원숫자 원 37번",0],["㊳","동그라미 숫자 38","원숫자 원 38번",0],["㊴","동그라미 숫자 39","원숫자 원 39번",0],["㊵","동그라미 숫자 40","원숫자 원 40번",0],["㊶","동그라미 숫자 41","원숫자 원 41번",0],["㊷","동그라미 숫자 42","원숫자 원 42번",0],["㊸","동그라미 숫자 43","원숫자 원 43번",0],["㊹","동그라미 숫자 44","원숫자 원 44번",0],["㊺","동그라미 숫자 45","원숫자 원 45번",0],["㊻","동그라미 숫자 46","원숫자 원 46번",0],["㊼","동그라미 숫자 47","원숫자 원 47번",0],["㊽","동그라미 숫자 48","원숫자 원 48번",0],["㊾","동그라미 숫자 49","원숫자 원 49번",0],["㊿","동그라미 숫자 50","원숫자 원 50번",0],["⓪","동그라미 숫자 0","원숫자",0],["❶","검은 동그라미 숫자 1","채운 원숫자",0],["❷","검은 동그라미 숫자 2","채운 원숫자",0],["❸","검은 동그라미 숫자 3","채운 원숫자",0],["❹","검은 동그라미 숫자 4","채운 원숫자",0],["❺","검은 동그라미 숫자 5","채운 원숫자",0],["❻","검은 동그라미 숫자 6","채운 원숫자",0],["❼","검은 동그라미 숫자 7","채운 원숫자",0],["❽","검은 동그라미 숫자 8","채운 원숫자",0],["❾","검은 동그라미 숫자 9","채운 원숫자",0],["❿","검은 동그라미 숫자 10","채운 원숫자",0],["⓫","검은 동그라미 숫자 11","채운 원숫자",0],["⓬","검은 동그라미 숫자 12","채운 원숫자",0],["⓭","검은 동그라미 숫자 13","채운 원숫자",0],["⓮","검은 동그라미 숫자 14","채운 원숫자",0],["⓯","검은 동그라미 숫자 15","채운 원숫자",0],["⓰","검은 동그라미 숫자 16","채운 원숫자",0],["⓱","검은 동그라미 숫자 17","채운 원숫자",0],["⓲","검은 동그라미 숫자 18","채운 원숫자",0],["⓳","검은 동그라미 숫자 19","채운 원숫자",0],["⓴","검은 동그라미 숫자 20","채운 원숫자",0],["⑴","괄호 숫자 1","괄호숫자",1],["⑵","괄호 숫자 2","괄호숫자",1],["⑶","괄호 숫자 3","괄호숫자",1],["⑷","괄호 숫자 4","괄호숫자",1],["⑸","괄호 숫자 5","괄호숫자",1],["⑹","괄호 숫자 6","괄호숫자",1],["⑺","괄호 숫자 7","괄호숫자",1],["⑻","괄호 숫자 8","괄호숫자",1],["⑼","괄호 숫자 9","괄호숫자",1],["⑽","괄호 숫자 10","괄호숫자",1],["⑾","괄호 숫자 11","괄호숫자",1],["⑿","괄호 숫자 12","괄호숫자",1],["⒀","괄호 숫자 13","괄호숫자",1],["⒁","괄호 숫자 14","괄호숫자",1],["⒂","괄호 숫자 15","괄호숫자",1],["⒃","괄호 숫자 16","괄호숫자",0],["⒄","괄호 숫자 17","괄호숫자",0],["⒅","괄호 숫자 18","괄호숫자",0],["⒆","괄호 숫자 19","괄호숫자",0],["⒇","괄호 숫자 20","괄호숫자",0],["Ⅰ","로마 숫자 1","로마숫자 대문자 i",1],["Ⅱ","로마 숫자 2","로마숫자 대문자 ii",1],["Ⅲ","로마 숫자 3","로마숫자 대문자 iii",1],["Ⅳ","로마 숫자 4","로마숫자 대문자 iv",1],["Ⅴ","로마 숫자 5","로마숫자 대문자 v",1],["Ⅵ","로마 숫자 6","로마숫자 대문자 vi",1],["Ⅶ","로마 숫자 7","로마숫자 대문자 vii",1],["Ⅷ","로마 숫자 8","로마숫자 대문자 viii",1],["Ⅸ","로마 숫자 9","로마숫자 대문자 ix",1],["Ⅹ","로마 숫자 10","로마숫자 대문자 x",1],["ⅰ","로마 숫자 소문자 1","로마숫자 i",1],["ⅱ","로마 숫자 소문자 2","로마숫자 ii",1],["ⅲ","로마 숫자 소문자 3","로마숫자 iii",1],["ⅳ","로마 숫자 소문자 4","로마숫자 iv",1],["ⅴ","로마 숫자 소문자 5","로마숫자 v",1],["ⅵ","로마 숫자 소문자 6","로마숫자 vi",1],["ⅶ","로마 숫자 소문자 7","로마숫자 vii",1],["ⅷ","로마 숫자 소문자 8","로마숫자 viii",1],["ⅸ","로마 숫자 소문자 9","로마숫자 ix",1],["ⅹ","로마 숫자 소문자 10","로마숫자 x",1],["⁰","위 첨자 0","윗첨자 위첨자 제곱",0],["¹","위 첨자 1","윗첨자 위첨자 제곱",1],["²","위 첨자 2","윗첨자 위첨자 제곱",1],["³","위 첨자 3","윗첨자 위첨자 제곱 세제곱",1],["⁴","위 첨자 4","윗첨자 위첨자 제곱",1],["⁵","위 첨자 5","윗첨자 위첨자 제곱",0],["⁶","위 첨자 6","윗첨자 위첨자 제곱",0],["⁷","위 첨자 7","윗첨자 위첨자 제곱",0],["⁸","위 첨자 8","윗첨자 위첨자 제곱",0],["⁹","위 첨자 9","윗첨자 위첨자 제곱",0],["ⁿ","위 첨자 n","윗첨자 n제곱",1],["⁺","위 첨자 더하기","이온 양이온",0],["⁻","위 첨자 빼기","이온 음이온",0],["₀","아래 첨자 0","아랫첨자 아래첨자 화학식",0],["₁","아래 첨자 1","아랫첨자 아래첨자 화학식",1],["₂","아래 첨자 2","아랫첨자 아래첨자 화학식",1],["₃","아래 첨자 3","아랫첨자 아래첨자 화학식",1],["₄","아래 첨자 4","아랫첨자 아래첨자 화학식",1],["₅","아래 첨자 5","아랫첨자 아래첨자 화학식",0],["₆","아래 첨자 6","아랫첨자 아래첨자 화학식",0],["₇","아래 첨자 7","아랫첨자 아래첨자 화학식",0],["₈","아래 첨자 8","아랫첨자 아래첨자 화학식",0],["₉","아래 첨자 9","아랫첨자 아래첨자 화학식",0],["㉠","동그라미 ㄱ","원문자 한글 자음 ᄀ",1],["㉡","동그라미 ㄴ","원문자 한글 자음 ᄂ",1],["㉢","동그라미 ㄷ","원문자 한글 자음 ᄃ",1],["㉣","동그라미 ㄹ","원문자 한글 자음 ᄅ",1],["㉤","동그라미 ㅁ","원문자 한글 자음 ᄆ",1],["㉥","동그라미 ㅂ","원문자 한글 자음 ᄇ",1],["㉦","동그라미 ㅅ","원문자 한글 자음 ᄉ",1],["㉧","동그라미 ㅇ","원문자 한글 자음 ᄋ",1],["㉨","동그라미 ㅈ","원문자 한글 자음 ᄌ",1],["㉩","동그라미 ㅊ","원문자 한글 자음 ᄎ",1],["㉪","동그라미 ㅋ","원문자 한글 자음 ᄏ",1],["㉫","동그라미 ㅌ","원문자 한글 자음 ᄐ",1],["㉬","동그라미 ㅍ","원문자 한글 자음 ᄑ",1],["㉭","동그라미 ㅎ","원문자 한글 자음 ᄒ",1],["㉮","동그라미 가","원문자 한글",1],["㉯","동그라미 나","원문자 한글",1],["㉰","동그라미 다","원문자 한글",1],["㉱","동그라미 라","원문자 한글",1],["㉲","동그라미 마","원문자 한글",1],["㉳","동그라미 바","원문자 한글",1],["㉴","동그라미 사","원문자 한글",1],["㉵","동그라미 아","원문자 한글",1],["㉶","동그라미 자","원문자 한글",1],["㉷","동그라미 차","원문자 한글",1],["㉸","동그라미 카","원문자 한글",1],["㉹","동그라미 타","원문자 한글",1],["㉺","동그라미 파","원문자 한글",1],["㉻","동그라미 하","원문자 한글",1],["㈀","괄호 ㄱ","괄호문자 한글 자음",1],["㈁","괄호 ㄴ","괄호문자 한글 자음",1],["㈂","괄호 ㄷ","괄호문자 한글 자음",1],["㈃","괄호 ㄹ","괄호문자 한글 자음",1],["㈄","괄호 ㅁ","괄호문자 한글 자음",1],["㈅","괄호 ㅂ","괄호문자 한글 자음",1],["㈆","괄호 ㅅ","괄호문자 한글 자음",1],["㈇","괄호 ㅇ","괄호문자 한글 자음",1],["㈈","괄호 ㅈ","괄호문자 한글 자음",1],["㈉","괄호 ㅊ","괄호문자 한글 자음",1],["㈊","괄호 ㅋ","괄호문자 한글 자음",1],["㈋","괄호 ㅌ","괄호문자 한글 자음",1],["㈌","괄호 ㅍ","괄호문자 한글 자음",1],["㈍","괄호 ㅎ","괄호문자 한글 자음",1],["㈎","괄호 가","괄호문자 한글",1],["㈏","괄호 나","괄호문자 한글",1],["㈐","괄호 다","괄호문자 한글",1],["㈑","괄호 라","괄호문자 한글",1],["㈒","괄호 마","괄호문자 한글",1],["㈓","괄호 바","괄호문자 한글",1],["㈔","괄호 사","괄호문자 한글",1],["㈕","괄호 아","괄호문자 한글",1],["㈖","괄호 자","괄호문자 한글",1],["㈗","괄호 차","괄호문자 한글",1],["㈘","괄호 카","괄호문자 한글",1],["㈙","괄호 타","괄호문자 한글",1],["㈚","괄호 파","괄호문자 한글",1],["㈛","괄호 하","괄호문자 한글",1],["Ⓐ","동그라미 대문자 A","원문자 영어 알파벳 a",0],["Ⓑ","동그라미 대문자 B","원문자 영어 알파벳 b",0],["Ⓒ","동그라미 대문자 C","원문자 영어 알파벳 c",0],["Ⓓ","동그라미 대문자 D","원문자 영어 알파벳 d",0],["Ⓔ","동그라미 대문자 E","원문자 영어 알파벳 e",0],["Ⓕ","동그라미 대문자 F","원문자 영어 알파벳 f",0],["Ⓖ","동그라미 대문자 G","원문자 영어 알파벳 g",0],["Ⓗ","동그라미 대문자 H","원문자 영어 알파벳 h",0],["Ⓘ","동그라미 대문자 I","원문자 영어 알파벳 i",0],["Ⓙ","동그라미 대문자 J","원문자 영어 알파벳 j",0],["Ⓚ","동그라미 대문자 K","원문자 영어 알파벳 k",0],["Ⓛ","동그라미 대문자 L","원문자 영어 알파벳 l",0],["Ⓜ","동그라미 대문자 M","원문자 영어 알파벳 m",0],["Ⓝ","동그라미 대문자 N","원문자 영어 알파벳 n",0],["Ⓞ","동그라미 대문자 O","원문자 영어 알파벳 o",0],["Ⓟ","동그라미 대문자 P","원문자 영어 알파벳 p",0],["Ⓠ","동그라미 대문자 Q","원문자 영어 알파벳 q",0],["Ⓡ","동그라미 대문자 R","원문자 영어 알파벳 r",0],["Ⓢ","동그라미 대문자 S","원문자 영어 알파벳 s",0],["Ⓣ","동그라미 대문자 T","원문자 영어 알파벳 t",0],["Ⓤ","동그라미 대문자 U","원문자 영어 알파벳 u",0],["Ⓥ","동그라미 대문자 V","원문자 영어 알파벳 v",0],["Ⓦ","동그라미 대문자 W","원문자 영어 알파벳 w",0],["Ⓧ","동그라미 대문자 X","원문자 영어 알파벳 x",0],["Ⓨ","동그라미 대문자 Y","원문자 영어 알파벳 y",0],["Ⓩ","동그라미 대문자 Z","원문자 영어 알파벳 z",0],["ⓐ","동그라미 소문자 a","원문자 영어 알파벳",1],["ⓑ","동그라미 소문자 b","원문자 영어 알파벳",1],["ⓒ","동그라미 소문자 c","원문자 영어 알파벳",1],["ⓓ","동그라미 소문자 d","원문자 영어 알파벳",1],["ⓔ","동그라미 소문자 e","원문자 영어 알파벳",1],["ⓕ","동그라미 소문자 f","원문자 영어 알파벳",1],["ⓖ","동그라미 소문자 g","원문자 영어 알파벳",1],["ⓗ","동그라미 소문자 h","원문자 영어 알파벳",1],["ⓘ","동그라미 소문자 i","원문자 영어 알파벳",1],["ⓙ","동그라미 소문자 j","원문자 영어 알파벳",1],["ⓚ","동그라미 소문자 k","원문자 영어 알파벳",1],["ⓛ","동그라미 소문자 l","원문자 영어 알파벳",1],["ⓜ","동그라미 소문자 m","원문자 영어 알파벳",1],["ⓝ","동그라미 소문자 n","원문자 영어 알파벳",1],["ⓞ","동그라미 소문자 o","원문자 영어 알파벳",1],["ⓟ","동그라미 소문자 p","원문자 영어 알파벳",1],["ⓠ","동그라미 소문자 q","원문자 영어 알파벳",1],["ⓡ","동그라미 소문자 r","원문자 영어 알파벳",1],["ⓢ","동그라미 소문자 s","원문자 영어 알파벳",1],["ⓣ","동그라미 소문자 t","원문자 영어 알파벳",1],["ⓤ","동그라미 소문자 u","원문자 영어 알파벳",1],["ⓥ","동그라미 소문자 v","원문자 영어 알파벳",1],["ⓦ","동그라미 소문자 w","원문자 영어 알파벳",1],["ⓧ","동그라미 소문자 x","원문자 영어 알파벳",1],["ⓨ","동그라미 소문자 y","원문자 영어 알파벳",1],["ⓩ","동그라미 소문자 z","원문자 영어 알파벳",1],["㊀","동그라미 한자 一","원문자 숫자",0],["㊁","동그라미 한자 二","원문자 숫자",0],["㊂","동그라미 한자 三","원문자 숫자",0],["㊃","동그라미 한자 四","원문자 숫자",0],["㊄","동그라미 한자 五","원문자 숫자",0],["㊅","동그라미 한자 六","원문자 숫자",0],["㊆","동그라미 한자 七","원문자 숫자",0],["㊇","동그라미 한자 八","원문자 숫자",0],["㊈","동그라미 한자 九","원문자 숫자",0],["㊉","동그라미 한자 十","원문자 숫자",0],["㊊","동그라미 한자 월요일","요일 月",0],["㊋","동그라미 한자 화요일","요일 火",0],["㊌","동그라미 한자 수요일","요일 水",0],["㊍","동그라미 한자 목요일","요일 木",0],["㊎","동그라미 한자 금요일","요일 金",0],["㊏","동그라미 한자 토요일","요일 土",0],["㊐","동그라미 한자 일요일","요일 日",0]]],["unit","㎡","단위","단위 단위 기호",[["℃","섭씨","온도 도씨",1],["℉","화씨","온도",1],["°","도(각도·온도)","도 각도 온도",1],["K","켈빈","온도 절대온도",1],["％","전각 퍼센트","%",1],["‰","퍼밀(천분율)","퍼밀 천분율",1],["㎡","제곱미터","평방미터 넓이 m2",1],["㎥","세제곱미터","입방미터 부피 루베 m3",1],["㎠","제곱센티미터","cm2",1],["㎤","세제곱센티미터","cm3",1],["㎟","제곱밀리미터","mm2",1],["㎣","세제곱밀리미터","mm3",1],["㎢","제곱킬로미터","km2",1],["㎦","세제곱킬로미터","km3",1],["㎜","밀리미터","길이 mm",1],["㎝","센티미터","길이 cm",1],["㎞","킬로미터","거리 km",1],["㎛","마이크로미터","미크론 um",1],["㎚","나노미터","nm",1],["㎎","밀리그램","무게 mg",1],["㎏","킬로그램","무게 kg",1],["㎍","마이크로그램","ug",1],["㏄","시시(cc)","시시 부피 cc",1],["㎖","밀리리터","ml",1],["㎗","데시리터","dl",1],["ℓ","리터","부피 l",1],["㎘","킬로리터","kl",1],["㎕","마이크로리터","ul",1],["㏊","헥타르","넓이 ha",1],["㎧","초속(m/s)","초속 미터 매 초",1],["㎨","가속도(m/s²)","가속도",1],["㎐","헤르츠","주파수 hz",1],["㎑","킬로헤르츠","khz",1],["㎒","메가헤르츠","mhz",1],["㎓","기가헤르츠","ghz",1],["㏈","데시벨","소음 db",1],["㎈","칼로리","cal",1],["㎉","킬로칼로리","kcal",1],["㎾","킬로와트","전력 kw",1],["㎿","메가와트","mw",1],["㎸","킬로볼트","kv",1],["Ω","옴","저항",1],["㏀","킬로옴","kω",1],["㎩","파스칼","압력 pa",1],["㎪","킬로파스칼","kpa",1],["㎫","메가파스칼","mpa",1],["㏖","몰","mol",1],["㏗","피에이치(pH)","피에이치 산성도 ph",0],["㏘","오후(p.m.)","오후 피엠 p.m.",1],["㏂","오전(a.m.)","오전 에이엠 a.m.",1],["Å","옹스트롬","",0],["㎰","피코초","ps",1],["㎲","마이크로초","us",1],["㎳","밀리초","ms",1]]],["money","💲","돈·상표","돈·상표 화폐 통화 돈",[["￦","원(전각)","원 전각 원화",1],["₩","원","원화 한국 돈",0],["＄","달러(전각)","달러 전각 미국 돈",1],["￥","엔·위안(전각)","엔 위안 전각 일본 중국 돈",1],["¥","엔·위안","엔 위안 일본 중국 돈",0],["€","유로","유럽 돈",1],["￡","파운드(전각)","파운드 전각 영국 돈",1],["£","파운드","영국 돈",0],["￠","센트(전각)","센트 전각",1],["¢","센트","",0],["₫","동","베트남 돈",0],["฿","바트","태국 돈",0],["₱","페소","필리핀 돈",0],["₹","루피","인도 돈",0],["₽","루블","러시아 돈",0],["₺","리라","튀르키예 돈",0],["₿","비트코인","",0],["¤","통화 기호","",1],["™","상표(TM)","상표 티엠 트레이드마크 tm",1],["®","등록 상표","알",1],["©","저작권","카피라이트 씨",0],["℠","서비스표","sm",0],["㈜","주식회사","주",1],["㉿","한국산업표준(KS)","한국 산업 표준 케이에스",1],["㉾","우편","우",0],["℡","전화(TEL)","전화 텔 tel",1],["☎","전화기(채움)","전화기 검은 전화",1],["☏","전화기(빈)","전화기 빈 전화",1],["✆","수화기","전화",0],["✉","편지 봉투","메일 이메일",0],["㏇","회사(Co.)","회사 co.",1],["℀","계정(a/c)","계정 a/c",0],["℅","씨오(c/o)","씨오 전교 케어오브 c/o",0],["℻","팩스(FAX)","팩스 fax",0]]],["math","➗","수학","수학 수학 기호 계산",[["＋","더하기","전각 플러스",1],["－","빼기","전각 마이너스",1],["×","곱하기","곱셈",1],["÷","나누기","나눗셈",1],["＝","등호","전각 같다",1],["≠","같지 않다","",1],["±","플러스마이너스","더하기 빼기",1],["∓","마이너스플러스","",0],["＜","작다","부등호",1],["＞","크다","부등호",1],["≤","작거나 같다","이하 부등호",1],["≥","크거나 같다","이상 부등호",1],["≦","작거나 같다(두 줄)","같다 두 줄 이하",0],["≧","크거나 같다(두 줄)","같다 두 줄 이상",0],["≪","매우 작다","",1],["≫","매우 크다","",1],["≒","거의 같다","약 근삿값",1],["≈","거의 같다(물결)","같다 물결 등호",0],["≡","합동","항등",1],["∽","닮음","",1],["∝","비례","",1],["√","루트","제곱근",1],["∛","세제곱근","",0],["∞","무한대","무한 영원",1],["∠","각","",1],["⊥","수직","",1],["∴","그러므로","따라서",1],["∵","왜냐하면","",1],["∑","시그마(합)","시그마 합",1],["∏","파이(곱)","파이 곱",1],["∫","적분","인티그럴",1],["∬","이중 적분","",1],["∮","선적분","",1],["∂","편미분","라운드",1],["∇","나블라","델",1],["∆","델타(변화량)","델타 증가 변화량",0],["∈","원소이다","속한다 원소",1],["∋","원소로 갖는다","",1],["∉","속하지 않는다","",0],["⊂","부분집합","",1],["⊃","포함","",1],["⊆","부분집합이거나 같다","부분집합 같거나",1],["⊇","포함하거나 같다","포함 같거나",1],["∪","합집합","",1],["∩","교집합","",1],["∅","공집합","",0],["∧","그리고","논리",1],["∨","또는","논리",1],["￢","부정","논리",1],["∀","모든","임의",1],["∃","존재한다","",1],["⌒","호","",1],["π","파이(원주율)","파이 원주율",1],["½","2분의 1","분수 반",1],["⅓","3분의 1","분수",1],["⅔","3분의 2","분수",1],["¼","4분의 1","분수",1],["¾","4분의 3","분수",1],["⅕","5분의 1","분수",0],["⅛","8분의 1","분수",1],["⅜","8분의 3","분수",1],["⅝","8분의 5","분수",1],["⅞","8분의 7","분수",1],["α","알파","그리스",1],["β","베타","그리스",1],["γ","감마","그리스",1],["δ","델타","그리스",1],["ε","엡실론","그리스",1],["θ","세타","그리스",1],["λ","람다","그리스",1],["μ","뮤","마이크로 그리스",1],["ρ","로","그리스",1],["σ","시그마","그리스",1],["φ","파이(지름)","파이 지름 그리스",1],["ω","오메가","그리스",1],["Ω","오메가","대문자 그리스",1],["Σ","시그마 대문자","그리스",1],["Δ","델타 대문자","그리스",1]]],["music","🎵","음표","음표 음표 음악 노래",[["♪","팔분음표","",1],["♬","십육분음표","이어진 음표",1],["♩","사분음표","",1],["♫","이어진 팔분음표","",0],["♭","플랫(내림표)","플랫 내림표",1],["♯","샵(올림표)","샵 올림표",0],["♮","제자리표","",0],["𝄞","높은음자리표","",0],["𝄢","낮은음자리표","",0],["▶","재생","",1],["⏸","일시 정지","",0],["■","정지","",1],["⏭","다음 곡","",0],["⏮","이전 곡","",0],["↻","시계 방향 화살표","반복",0],["ılılılıılılı","소리 막대","이퀄라이저",1],["●━━━━──","재생 막대","진행",1]]],["flower","🌸","꽃·자연","꽃·자연 꽃 자연",[["✿","검은 꽃","",0],["❀","흰 꽃","",0],["❁","여덟 잎 꽃","",0],["✾","여섯 잎 꽃","",0],["❃","눈물 꽃잎","",0],["❊","여덟 갈래 꽃","",0],["✤","네 잎 꽃","",0],["✥","네 방울 꽃","",0],["⚘","꽃 한 송이","",0],["ꕥ","겹꽃","",0],["𖤣𖥧","풀","새싹",0],["𖠋","사람","",0],["☘","세 잎 클로버","토끼풀",0],["♣","클로버(채움)","클로버 검은",1],["♧","클로버(빈)","클로버 빈",1],["❄","눈꽃","눈송이 겨울",0],["❅","눈송이","겨울",0],["❆","굵은 눈송이","겨울",0],["☃","눈사람","겨울",0],["☀","해","태양 맑음",0],["☼","빈 해","태양",0],["☁","구름","흐림",0],["☂","우산","비",0],["☔","비 오는 우산","",0],["☾","초승달(오른쪽)","초승달 오른쪽 밤",0],["☽","초승달(왼쪽)","초승달 왼쪽 밤",0],["☄","혜성","",0],["⚡","번개","",0],["♨","온천","목욕",1],["𓇼","불가사리","바다",0],["𓆉","거북이","바다",0],["𓆝","물고기","바다",0],["𓆡","큰 물고기","바다",0],["𓅯","새","오리",0],["𓃠","고양이","상형",0],["𓃱","기린","상형",0],["𓂃","숨결","물결 바람",0],["𖦹","소용돌이","어지러움",0]]],["icon","☺","아이콘","표정·카드·기타 아이콘 기호",[["☺","웃는 얼굴","스마일",0],["☻","검은 웃는 얼굴","",0],["☹","찡그린 얼굴","슬픔",0],["㋛","웃는 얼굴(시)","얼굴 시 가타카나",0],["ツ","웃는 얼굴(츠)","얼굴 츠 가타카나",1],["ت","웃는 얼굴(점 두 개)","얼굴 아랍 문자",0],["♂","남자 기호","수컷",1],["♀","여자 기호","암컷",1],["⚥","남녀","",0],["♠","스페이드 카드","",1],["♤","빈 스페이드 카드","",1],["♦","다이아 카드","",0],["♢","빈 다이아 카드","",0],["♣","클로버(채움)","클로버 카드",1],["♛","퀸 왕관(채움)","검은 왕관",0],["♕","퀸 왕관(빈)","왕관",0],["♚","킹 왕관(채움)","왕관 체스",0],["♔","킹 왕관(빈)","빈 왕관 체스",0],["♞","말(나이트)","말 나이트 체스",0],["⚀","주사위 1","",0],["⚁","주사위 2","",0],["⚂","주사위 3","",0],["⚃","주사위 4","",0],["⚄","주사위 5","",0],["⚅","주사위 6","",0],["✂","가위","자르는 선",0],["✈","비행기","여행",0],["✎","연필(기운)","연필 쓰기",0],["✏","연필","",0],["✍","글 쓰는 손","",0],["✌","브이 손가락","",0],["☕","커피","카페",0],["⌚","손목시계","시간",0],["⌛","모래시계","",0],["⏰","알람 시계","",0],["⚓","닻","",0],["⚔","칼","검",0],["⚖","저울","",0],["⚙","톱니바퀴","설정",0],["⌘","커맨드 키","",0],["⌥","옵션 키","",0],["⌫","지우기 키","",0],["☯","태극 문양","음양",0],["☮","평화","",0],["✝","십자가","",0],["☪","초승달과 별","",0],["卍","만자","절 불교",1],["♲","재활용","",0],["♿","휠체어","",0],["☠","해골","",0],["♈","양자리","별자리",0],["♉","황소자리","별자리",0],["♊","쌍둥이자리","별자리",0],["♋","게자리","별자리",0],["♌","사자자리","별자리",0],["♍","처녀자리","별자리",0],["♎","천칭자리","별자리",0],["♏","전갈자리","별자리",0],["♐","궁수자리","사수 별자리",0],["♑","염소자리","별자리",0],["♒","물병자리","별자리",0],["♓","물고기자리","별자리",0],["୨୧","리본","귀여운",0],["⋈","나비넥타이 리본","",0],["ଓ","날개","하트 리본",0],["ʚ","왼쪽 날개","",0],["ɞ","오른쪽 날개","",0],["࿐","소용돌이 꼬리","",0]]],["line","➖","선·구분선","줄·표 선 줄 구분선 표",[["─","가로선","",1],["━","굵은 가로선","",1],["│","세로선","",1],["┃","굵은 세로선","",1],["═","두 줄 가로선","",0],["║","두 줄 세로선","",0],["┄","점선 가로","",0],["┈","가는 점선 가로","",0],["┆","점선 세로","",0],["┌","왼쪽 위 모서리","표 테두리",1],["┐","오른쪽 위 모서리","표 테두리",1],["└","왼쪽 아래 모서리","표 테두리",1],["┘","오른쪽 아래 모서리","표 테두리",1],["├","왼쪽 갈래","표 테두리",1],["┤","오른쪽 갈래","표 테두리",1],["┬","위쪽 갈래","표 테두리",1],["┴","아래쪽 갈래","표 테두리",1],["┼","십자 교차","표 테두리",1],["╭","둥근 모서리 왼쪽 위","말풍선 테두리",0],["╮","둥근 모서리 오른쪽 위","말풍선 테두리",0],["╰","둥근 모서리 왼쪽 아래","말풍선 테두리",0],["╯","둥근 모서리 오른쪽 아래","말풍선 테두리",0],["╔","두 줄 모서리 왼쪽 위","표 테두리",0],["╗","두 줄 모서리 오른쪽 위","표 테두리",0],["╚","두 줄 모서리 왼쪽 아래","표 테두리",0],["╝","두 줄 모서리 오른쪽 아래","표 테두리",0],["▁","막대 높이 1","그래프",0],["▂","막대 높이 2","그래프",0],["▃","막대 높이 3","그래프",0],["▄","막대 높이 4","그래프",0],["▅","막대 높이 5","그래프",0],["▆","막대 높이 6","그래프",0],["▇","막대 높이 7","그래프",0],["█","막대 높이 8","그래프",0],["────────────","실선 구분선","줄 나누기",1],["━━━━━━━━━━━━","굵은 실선 구분선","줄 나누기",1],["════════════","두 줄 구분선","나누기",0],["┈┈┈┈┈┈┈┈┈┈┈┈","점선 구분선","줄 나누기",0],["· · · · · · · · · · · ·","점 구분선","줄 나누기",1],["✂┈┈┈┈┈┈┈┈┈┈","자르는 선 가위 구분선","줄 나누기",0],["━━━━━━ ✦ ━━━━━━","별 장식 구분선","줄 나누기",0],["──── ♡ ────","하트 장식 구분선","줄 나누기",1],["⋆｡˚ ✩ ──── ✩ ˚｡⋆","별 반짝 구분선","줄 나누기",0],["┈┈┈┈ ✿ ┈┈┈┈","꽃 장식 구분선","줄 나누기",0],["◇─◇──◇────◇──◇─◇","마름모 장식 구분선","줄 나누기",1],["▶━━━━━━━━━━◀","세모 장식 구분선","줄 나누기",1],["⊱ ────── ✦ ────── ⊰","우아한 장식 구분선","줄 나누기",0],["୨୧ ┈┈┈┈┈┈┈ ୨୧","리본 장식 귀여운 구분선","줄 나누기",0],["▔▔▔▔▔▔▔▔▔▔","윗줄 구분선","줄 나누기",0],["～～～～～～～～","물결 구분선","줄 나누기",1]]],["face","(ᵔᴗᵔ)","텍스트 이모티콘","이모티콘 표정 텍스트",[["(◍•ᴗ•◍)","기쁨 이모티콘","웃음 행복",0],["( ˘ᵕ˘ )","기쁨 이모티콘","웃음 행복",0],["(*ˊᵕˋ*)","기쁨 이모티콘","웃음 행복",0],["(๑˃ᴗ˂)ﻭ","기쁨 이모티콘","웃음 행복",0],["ヽ(´▽`)/","기쁨 이모티콘","웃음 행복",0],["(*^▽^*)","기쁨 이모티콘","웃음 행복",1],["(＾▽＾)","기쁨 이모티콘","웃음 행복",1],["(≧▽≦)","기쁨 이모티콘","웃음 행복",0],["٩(◕‿◕｡)۶","기쁨 이모티콘","웃음 행복",0],["(｡◕‿◕｡)","기쁨 이모티콘","웃음 행복",0],["◡̈","기쁨 이모티콘","웃음 행복",0],["(●'◡'●)","기쁨 이모티콘","웃음 행복",0],["(*´▽`*)","기쁨 이모티콘","웃음 행복",1],["(´∀`)","기쁨 이모티콘","웃음 행복",1],["ᵔᴥᵔ","기쁨 이모티콘","웃음 행복",0],["(๑•ᴗ•๑)","기쁨 이모티콘","웃음 행복",0],["◟( ˘ ³˘)◞","기쁨 이모티콘","웃음 행복",0],["(✿◠‿◠)","기쁨 이모티콘","웃음 행복",0],["(♥ω♥*)","사랑 이모티콘","하트 뽀뽀",1],["(づ￣ ³￣)づ","사랑 이모티콘","하트 뽀뽀",1],["(っ˘з(˘⌣˘ )","사랑 이모티콘","하트 뽀뽀",0],["♡(˃͈ દ ˂͈ ༶ )","사랑 이모티콘","하트 뽀뽀",0],["( ˶ˆ꒳ˆ˵ )♡","사랑 이모티콘","하트 뽀뽀",0],["(ღ˘⌣˘ღ)","사랑 이모티콘","하트 뽀뽀",0],["(*˘︶˘*).｡.:*♡","사랑 이모티콘","하트 뽀뽀",0],["(♡˙︶˙♡)","사랑 이모티콘","하트 뽀뽀",0],["( ˘ ³˘)♥","사랑 이모티콘","하트 뽀뽀",1],["(｡♥‿♥｡)","사랑 이모티콘","하트 뽀뽀",0],["(灬º‿º灬)♡","사랑 이모티콘","하트 뽀뽀",0],["♡´･ᴗ･`♡","사랑 이모티콘","하트 뽀뽀",0],["(ㅠ﹏ㅠ)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(T_T)","슬픔 이모티콘","울음 눈물 ㅠㅠ",1],["(ㅜㅜ)","슬픔 이모티콘","울음 눈물 ㅠㅠ",1],["( ; ω ; )","슬픔 이모티콘","울음 눈물 ㅠㅠ",1],["(｡•́︿•̀｡)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(っ˘̩╭╮˘̩)っ","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(╥﹏╥)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(ಥ﹏ಥ)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["｡ﾟ(ﾟ´Д｀ﾟ)ﾟ｡","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(つ﹏⊂)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(｡ŏ﹏ŏ)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(இ﹏இ`｡)","슬픔 이모티콘","울음 눈물 ㅠㅠ",0],["(｀Д´)","화남 이모티콘","분노 짜증",1],["(╬ Ò﹏Ó)","화남 이모티콘","분노 짜증",0],["(ノಠ益ಠ)ノ","화남 이모티콘","분노 짜증",0],["(≖_≖ )","화남 이모티콘","분노 짜증",0],["(￣^￣)","화남 이모티콘","분노 짜증",1],["(╯°□°）╯︵ ┻━┻","화남 이모티콘","분노 짜증",0],["┬─┬ノ( º _ ºノ)","화남 이모티콘","분노 짜증",1],["(눈_눈)","화남 이모티콘","분노 짜증",1],["(¬_¬)","화남 이모티콘","분노 짜증",0],["(•̀o•́)ง","화남 이모티콘","분노 짜증",0],["Σ(°△°|||)","놀람 이모티콘","당황 깜짝",1],["(⊙_⊙)","놀람 이모티콘","당황 깜짝",1],["(°ロ°)","놀람 이모티콘","당황 깜짝",1],["(゜゜;)","놀람 이모티콘","당황 깜짝",0],["( ⚆ _ ⚆ )","놀람 이모티콘","당황 깜짝",0],["w(ﾟДﾟ)w","놀람 이모티콘","당황 깜짝",0],["(ʘᗩʘ')","놀람 이모티콘","당황 깜짝",0],["(・_・;)","놀람 이모티콘","당황 깜짝",0],["(；一_一)","놀람 이모티콘","당황 깜짝",1],["(⊙﹏⊙)","놀람 이모티콘","당황 깜짝",0],["( ꒪Д꒪)","놀람 이모티콘","당황 깜짝",0],["(ง •̀_•́)ง","응원 이모티콘","화이팅 힘내",0],["٩( ᐛ )و","응원 이모티콘","화이팅 힘내",0],["(๑•̀ㅂ•́)و✧","응원 이모티콘","화이팅 힘내",0],["p(´∇｀)q","응원 이모티콘","화이팅 힘내",1],["ᕦ(ò_óˇ)ᕤ","응원 이모티콘","화이팅 힘내",0],["(•̀ᴗ•́)و","응원 이모티콘","화이팅 힘내",0],["ᕙ(⇀‸↼‶)ᕗ","응원 이모티콘","화이팅 힘내",0],["(｀・ω・´)ゞ","응원 이모티콘","화이팅 힘내",0],["(و ˃̵ᴗ˂̵)و","응원 이모티콘","화이팅 힘내",0],["ヾ(≧▽≦*)o","축하 이모티콘","생일 파티 신남",0],["(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧","축하 이모티콘","생일 파티 신남",0],["✧*。٩(ˊᗜˋ*)و✧*。","축하 이모티콘","생일 파티 신남",0],["(*＾▽＾)／","축하 이모티콘","생일 파티 신남",1],["~(˘▾˘~)","축하 이모티콘","생일 파티 신남",0],["♪(´▽｀)","축하 이모티콘","생일 파티 신남",1],["(〜￣▽￣)〜","축하 이모티콘","생일 파티 신남",0],["＼(^o^)／","축하 이모티콘","생일 파티 신남",1],["(ﾉ´ヮ`)ﾉ*: ･ﾟ","축하 이모티콘","생일 파티 신남",0],["♬♩♪♩ヽ(・ˇ∀ˇ・ゞ)","축하 이모티콘","생일 파티 신남",0],["( ´ ▽ ` )ﾉ","인사 이모티콘","안녕 손",0],["(*・ω・)ﾉ","인사 이모티콘","안녕 손",0],["ヾ(＾∇＾)","인사 이모티콘","안녕 손",0],["(・∀・)ノ","인사 이모티콘","안녕 손",0],["( ˙꒳˙ )ﾉ","인사 이모티콘","안녕 손",0],["m(_ _)m","인사 이모티콘","안녕 손",1],["(_ _)","인사 이모티콘","안녕 손",1],["(シ_ _)シ","인사 이모티콘","안녕 손",1],["(°∀°)ﾉ","인사 이모티콘","안녕 손",0],["ヾ(・ω・*)","인사 이모티콘","안녕 손",0],["(－_－) zzZ","졸림 이모티콘","피곤 잠",1],["(´-ω-`)","졸림 이모티콘","피곤 잠",1],["( ˘ω˘ )ｽﾔ","졸림 이모티콘","피곤 잠",0],["(=_=)","졸림 이모티콘","피곤 잠",1],["(∪｡∪)｡｡｡zzz","졸림 이모티콘","피곤 잠",0],["_(:3」∠)_","졸림 이모티콘","피곤 잠",1],["(︶｡︶✽)","졸림 이모티콘","피곤 잠",0],["(´～`)","졸림 이모티콘","피곤 잠",1],["(⁄ ⁄•⁄ω⁄•⁄ ⁄)","부끄 이모티콘","수줍 귀여운",0],["(*/ω＼)","부끄 이모티콘","수줍 귀여운",1],["(〃▽〃)","부끄 이모티콘","수줍 귀여운",1],["(//▽//)","부끄 이모티콘","수줍 귀여운",1],["(⸝⸝ᵕᴗᵕ⸝⸝)","부끄 이모티콘","수줍 귀여운",0],["(⸝⸝⸝°_°⸝⸝⸝)","부끄 이모티콘","수줍 귀여운",0],["( ⸝⸝•ᴗ•⸝⸝ )","부끄 이모티콘","수줍 귀여운",0],["(,,•﹏•,,)","부끄 이모티콘","수줍 귀여운",0],["₍ᐢ..ᐢ₎","부끄 이모티콘","수줍 귀여운",0],["꒰ঌ ໒꒱","부끄 이모티콘","수줍 귀여운",0],["(=^･ω･^=)","동물 이모티콘","고양이 강아지 토끼 곰",0],["(=①ω①=)","동물 이모티콘","고양이 강아지 토끼 곰",1],["ฅ^•ﻌ•^ฅ","동물 이모티콘","고양이 강아지 토끼 곰",0],["ฅ(^・ω・^ฅ)","동물 이모티콘","고양이 강아지 토끼 곰",0],["(^._.^)ﾉ","동물 이모티콘","고양이 강아지 토끼 곰",0],["ʕ•ᴥ•ʔ","동물 이모티콘","고양이 강아지 토끼 곰",0],["ʕっ•ᴥ•ʔっ","동물 이모티콘","고양이 강아지 토끼 곰",0],["ʕ￫ᴥ￩ʔ","동물 이모티콘","고양이 강아지 토끼 곰",0],["૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა","동물 이모티콘","고양이 강아지 토끼 곰",0],["૮ ˙Ⱉ˙ ა","동물 이모티콘","고양이 강아지 토끼 곰",0],["(・(ｪ)・)","동물 이모티콘","고양이 강아지 토끼 곰",0],["₍ᐢ•ﻌ•ᐢ₎","동물 이모티콘","고양이 강아지 토끼 곰",0],["（・⊝・）","동물 이모티콘","고양이 강아지 토끼 곰",0],["<コ:彡","동물 이모티콘","고양이 강아지 토끼 곰",0],[">°))))彡","동물 이모티콘","고양이 강아지 토끼 곰",0],["( ͡°ᴥ ͡° ʋ)","동물 이모티콘","고양이 강아지 토끼 곰",0],["¯\\_(ツ)_/¯","으쓱 이모티콘","모름 글쎄",0],["┐(´～｀)┌","으쓱 이모티콘","모름 글쎄",1],["ʅ(◞‿◟)ʃ","으쓱 이모티콘","모름 글쎄",0],["╮(╯▽╰)╭","으쓱 이모티콘","모름 글쎄",0],["( ͡° ͜ʖ ͡°)","으쓱 이모티콘","모름 글쎄",0],["(・・?","으쓱 이모티콘","모름 글쎄",0],["(￢‿￢ )","으쓱 이모티콘","모름 글쎄",0],["(⌐■_■)","으쓱 이모티콘","모름 글쎄",0],["( ͠° ͟ʖ ͡°)","으쓱 이모티콘","모름 글쎄",0],["( ˘▽˘)っ♨","음식 이모티콘","먹기 커피",1],["( っ˘ڡ˘ς)","음식 이모티콘","먹기 커피",0],["(๑´ڡ`๑)","음식 이모티콘","먹기 커피",0],["c(ˊᗜˋ*c)","음식 이모티콘","먹기 커피",0],["( ˙༥˙ )","음식 이모티콘","먹기 커피",0],["☕︎ (´∀｀)","음식 이모티콘","먹기 커피",0],["(*´ڡ`●)","음식 이모티콘","먹기 커피",0]]],["emoji","😀","이모지","이모지 이모지 이모티콘",[["😀","활짝 웃음","",0],["😁","이 보이는 웃음","",0],["😂","눈물 나게 웃음","",0],["🤣","데굴데굴 웃음","",0],["😊","수줍은 미소","",0],["🙂","살짝 미소","",0],["😉","윙크","",0],["😍","하트 눈 사랑","",0],["🥰","하트 얼굴 사랑","",0],["😘","뽀뽀 사랑","",0],["😋","맛있다 메롱","",0],["😎","선글라스 멋짐","",0],["🤔","생각 고민","",0],["😐","무표정","",0],["🙄","눈 굴리기","",0],["😴","잠 졸림","",0],["😭","엉엉 울음 슬픔","",0],["😢","눈물 슬픔","",0],["🥲","웃으며 눈물","",0],["😡","화남","",0],["🤬","욕 화남","",0],["😱","비명 놀람","",0],["😳","당황 부끄","",0],["🥺","애원 부탁","",0],["😅","식은땀 웃음","",0],["😇","천사","",0],["🤯","머리 폭발","",0],["🥳","파티 축하 생일","",0],["🤗","포옹","",0],["🤫","쉿","",0],["🤭","입 가림","",0],["😷","마스크 아픔","",0],["🤒","열 아픔","",0],["🤮","토","",0],["🥶","추위","",0],["🥵","더위","",0],["🤩","별 눈","",0],["😏","능글","",0],["😈","악마","",0],["👻","유령","",0],["💀","해골","",0],["👽","외계인","",0],["🤖","로봇","",0],["💩","똥","",0],["👍","좋아요 엄지 최고","",0],["👎","싫어요 엄지","",0],["👌","오케이 손","",0],["✌️","브이 손","",0],["🤞","행운 손가락","",0],["🫰","손가락 하트","",0],["🫶","손 하트","",0],["👏","박수","",0],["🙌","만세","",0],["🙏","기도 부탁 감사","",0],["🤝","악수","",0],["💪","힘 근육 화이팅","",0],["👋","안녕 인사 손","",0],["👉","오른쪽 가리키기","",0],["👈","왼쪽 가리키기","",0],["👆","위 가리키기","",0],["👇","아래 가리키기","",0],["✊","주먹","",0],["👀","눈 보기","",0],["🙋","손 들기","",0],["🙇","절 인사 사과","",0],["🙆","오케이 몸","",0],["🙅","안 돼 몸","",0],["🤷","으쓱 모름","",0],["🤦","이마 짚기","",0],["❤️","빨간 하트 사랑","",0],["🧡","주황 하트","",0],["💛","노란 하트","",0],["💚","초록 하트","",0],["💙","파란 하트","",0],["💜","보라 하트","",0],["🤍","하얀 하트","",0],["🖤","검은 하트","",0],["🤎","갈색 하트","",0],["🩷","분홍 하트","",0],["🩵","하늘색 하트","",0],["🩶","회색 하트","",0],["💔","깨진 하트 이별","",0],["💕","하트 두 개","",0],["💖","반짝 하트","",0],["💗","커지는 하트","",0],["💘","화살 하트","",0],["💝","리본 하트 선물","",0],["💌","러브레터 편지","",0],["💋","입술 뽀뽀","",0],["🎉","폭죽 축하 파티","",0],["🎊","색종이 축하","",0],["🎂","케이크 생일","",0],["🎁","선물","",0],["🎈","풍선","",0],["🏆","트로피 우승","",0],["🥇","금메달 1등","",0],["👑","왕관","",0],["💍","반지 결혼","",0],["🎄","크리스마스 트리","",0],["🎅","산타 크리스마스","",0],["☃️","눈사람 겨울","",0],["🎓","졸업","",0],["💐","꽃다발","",0],["🎵","음표","",0],["🎤","마이크 노래","",0],["🎮","게임","",0],["⚽","축구","",0],["⚾","야구","",0],["🏀","농구","",0],["🌸","벚꽃 봄","",0],["🌹","장미","",0],["🌷","튤립","",0],["🌻","해바라기","",0],["🌼","꽃","",0],["🍀","네 잎 클로버 행운","",0],["🌿","잎 풀","",0],["🍁","단풍 가을","",0],["🍂","낙엽 가을","",0],["🌙","달 밤","",0],["⭐","별","",0],["🌟","빛나는 별","",0],["✨","반짝","",0],["☀️","해 맑음","",0],["🌤️","해 구름","",0],["☁️","구름","",0],["🌧️","비","",0],["⛈️","천둥 비","",0],["❄️","눈송이 겨울","",0],["🌈","무지개","",0],["🔥","불","",0],["💧","물방울","",0],["🌊","파도 바다","",0],["🐶","강아지 개","",0],["🐱","고양이","",0],["🐰","토끼","",0],["🐻","곰","",0],["🐼","판다","",0],["🦊","여우","",0],["🐯","호랑이","",0],["🦁","사자","",0],["🐷","돼지","",0],["🐮","소","",0],["🐥","병아리","",0],["🐧","펭귄","",0],["🐢","거북이","",0],["🐟","물고기","",0],["🐳","고래","",0],["🦋","나비","",0],["🐝","벌","",0],["🐑","양","",0],["🐾","발자국 동물","",0],["☕","커피","",0],["🍺","맥주","",0],["🍻","건배 맥주","",0],["🥂","건배 샴페인","",0],["🍷","와인","",0],["🍗","치킨 닭다리","",0],["🍕","피자","",0],["🍔","햄버거","",0],["🍜","라면 국수","",0],["🍚","밥","",0],["🍙","주먹밥","",0],["🍱","도시락","",0],["🍞","빵","",0],["🍰","케이크 조각","",0],["🍪","쿠키","",0],["🍫","초콜릿","",0],["🍦","아이스크림","",0],["🍎","사과","",0],["🍓","딸기","",0],["🍑","복숭아","",0],["🍊","귤 오렌지","",0],["🍉","수박","",0],["🥕","당근","",0],["✅","초록 체크 완료","",0],["☑️","파란 체크","",0],["❌","빨간 엑스","",0],["⭕","빨간 동그라미","",0],["❗","느낌표","",0],["❓","물음표","",0],["⚠️","경고 주의","",0],["🚫","금지","",0],["💯","백점","",0],["🔔","종 알림","",0],["📢","확성기 공지","",0],["📌","압정 고정","",0],["📍","위치 핀","",0],["🔗","링크","",0],["📅","달력 날짜","",0],["⏰","알람 시간","",0],["📞","전화","",0],["📱","휴대폰","",0],["💻","노트북","",0],["📷","카메라 사진","",0],["📝","메모","",0],["📚","책","",0],["✏️","연필","",0],["📎","클립","",0],["🔍","돋보기 찾기","",0],["🔒","자물쇠","",0],["🔑","열쇠","",0],["💡","전구 아이디어","",0],["💰","돈","",0],["💳","카드 결제","",0],["🛒","장바구니","",0],["🚗","자동차","",0],["🚌","버스","",0],["🚇","지하철","",0],["✈️","비행기 여행","",0],["🏠","집","",0],["🏢","회사 건물","",0],["🏥","병원","",0],["🏫","학교","",0],["🔴","빨간 동그라미","",0],["🟠","주황 동그라미","",0],["🟡","노란 동그라미","",0],["🟢","초록 동그라미","",0],["🔵","파란 동그라미","",0],["🟣","보라 동그라미","",0],["⚫","검은 동그라미","",0],["⚪","하얀 동그라미","",0],["🟥","빨간 네모","",0],["🟧","주황 네모","",0],["🟨","노란 네모","",0],["🟩","초록 네모","",0],["🟦","파란 네모","",0],["🇰🇷","태극기 한국","",0]]]];
+/* 윈도 한글 입력기 「자음 → 한자 키」 목록의 순서 그대로(한 쪽에 9개) */
+const IME = {"ㄱ":"　！＇，．／：；？＾＿｀｜￣、。·‥…¨〃­―∥＼∼´～ˇ˘˝˚˙¸˛¡¿ː","ㄴ":"＂（）［］｛｝‘’“”〔〕〈〉《》「」『』【】","ㄷ":"＋－＜＝＞±×÷≠≤≥∞∴♂♀∠⊥⌒∂∇≡≒≪≫√∽∝∵∫∬∈∋⊆⊇⊂⊃∪∩∧∨￢⇒⇔∀∃∮∑∏","ㄹ":"＄％￦Ｆ′″℃Å￠￡￥¤℉‰€㎕㎖㎗ℓ㎘㏄㎣㎤㎥㎦㎙㎚㎛㎜㎝㎞㎟㎠㎡㎢㏊㎍㎎㎏㏏㎈㎉㏈㎧㎨㎰㎱㎲㎳㎴㎵㎶㎷㎸㎹㎀㎁㎂㎃㎄㎺㎻㎼㎽㎾㎿㎐㎑㎒㎓㎔Ω㏀㏁㎊㎋㎌㏖㏅㎭㎮㎯㏛㎩㎪㎫㎬㏝㏐㏓㏃㏉㏜㏆","ㅁ":"＃＆＊＠§※☆★○●◎◇◆□■△▲▽▼→←↑↓↔〓◁◀▷▶♤♠♡♥♧♣⊙◈▣◐◑▒▤▥▨▧▦▩♨☏☎☜☞¶†‡↕↗↙↖↘♭♩♪♬㉿㈜№㏇™㏂㏘℡®ªº㉾","ㅂ":"─│┌┐┘└├┬┤┴┼━┃┏┓┛┗┣┳┫┻╋┠┯┨┷┿┝┰┥┸╂┒┑┚┙┖┕┎┍┞┟┡┢┦┧┩┪┭┮┱┲┵┶┹┺┽┾╀╁╃╄╅╆╇╈╉╊","ㅅ":"㉠㉡㉢㉣㉤㉥㉦㉧㉨㉩㉪㉫㉬㉭㉮㉯㉰㉱㉲㉳㉴㉵㉶㉷㉸㉹㉺㉻㈀㈁㈂㈃㈄㈅㈆㈇㈈㈉㈊㈋㈌㈍㈎㈏㈐㈑㈒㈓㈔㈕㈖㈗㈘㈙㈚㈛","ㅇ":"ⓐⓑⓒⓓⓔⓕⓖⓗⓘⓙⓚⓛⓜⓝⓞⓟⓠⓡⓢⓣⓤⓥⓦⓧⓨⓩ①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⒜⒝⒞⒟⒠⒡⒢⒣⒤⒥⒦⒧⒨⒩⒪⒫⒬⒭⒮⒯⒰⒱⒲⒳⒴⒵⑴⑵⑶⑷⑸⑹⑺⑻⑼⑽⑾⑿⒀⒁⒂","ㅈ":"０１２３４５６７８９ⅰⅱⅲⅳⅴⅵⅶⅷⅸⅹⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ","ㅊ":"½⅓⅔¼¾⅛⅜⅝⅞¹²³⁴ⁿ₁₂₃₄","ㅋ":"ㄱㄲㄳㄴㄵㄶㄷㄸㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅃㅄㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ","ㅌ":"ㅥㅦㅧㅨㅩㅪㅫㅬㅭㅮㅯㅰㅱㅲㅳㅴㅵㅶㅷㅸㅹㅺㅻㅼㅽㅾㅿㆀㆁㆂㆃㆄㆅㆆㆇㆈㆉㆊㆋㆌㆍㆎ","ㅍ":"ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ","ㅎ":"ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψω","ㄲ":"ÆÐĦĲĿŁØŒÞŦŊæđðħıĳĸŀłøœßþŧŋŉ","ㄸ":"ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをん","ㅃ":"ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶ","ㅆ":"АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя"};
+
+/* ════════════════════════════════════════════════════════════
+   찾기 — 갈래·우리말 검색·눌러 복사·모아 쓰기·즐겨찾기
+   ════════════════════════════════════════════════════════════ */
+const ST = { cat: 'hot', q: '', mode: 'one', safe: false, sel: null, fav: [], rec: [] };
+const HOT = '♡ ♥ ★ ☆ ※ · → ← ↑ ↓ ✓ ✔ ● ○ ■ □ ▲ ▼ ▶ ◆ ◇ ① ② ③ ④ ⑤ ㉠ ㉡ ㉮ ℃ ㎡ ㎏ ㈜ ™ ♪ ♬ ✿ ❀ ✦ ✧ ♂ ♀ ☎ 「」 『』 【】 … ～ ± × ÷ ≠ ≤ ≥ ∞ √ ½ ² ³ ° ㅸ ʚɞ ୨୧ ( ˘ᵕ˘ ) ʕ•ᴥ•ʔ (T_T) ¯\\_(ツ)_/¯';
+const IDX = new Map();                                          /* 문자 → [문자, 이름, 찾는 말, 기본 문자, 갈래] */
+const ALL = [];
+CATS.forEach(c => c[4].forEach(r => { const e = [r[0], r[1], r[2], r[3], c]; ALL.push(e); if (!IDX.has(r[0])) IDX.set(r[0], e); }));
+const HOTL = (() => { const o = []; let t = HOT.split(' '); for (let i = 0; i < t.length; i++) { let s = t[i]; if (s === '(') { s = '( ˘ᵕ˘ )'; i += 2; } if (IDX.has(s)) o.push(IDX.get(s)); } return o; })();
+
+/* 윈도 「자음 → 한자 키」 자리. 목록은 한 쪽에 9개씩 나온다 */
+const IMEAT = new Map();
+Object.keys(IME).forEach(k => [...IME[k]].forEach((ch, i) => { if (!IMEAT.has(ch)) IMEAT.set(ch, [k, Math.floor(i / 9) + 1, i % 9 + 1]); }));
+function howTo(s) {
+  const one = [...s].length === 1, a = one && IMEAT.get(s);
+  if (a) return a[0] + ' → 한자 키 → ' + (a[1] > 1 ? a[1] + '쪽 ' : '') + a[2] + '번';
+  if (one && s.charCodeAt(0) < 127) return '자판에서 바로 쳐요';
+  const b = [...s].length === 2 && [...s].map(c => IMEAT.get(c)), pg = x => (x[1] > 1 ? x[1] + '쪽 ' : '') + x[2] + '번';
+  if (b && b[0] && b[1] && b[0][0] === b[1][0]) return b[0][0] + ' → 한자 키 → ' + pg(b[0]) + ', ' + (b[0][1] === b[1][1] ? b[1][2] + '번' : pg(b[1]));
+  return '한자 키 목록에 없어요. 복사해서 쓰세요';
+}
+const codeOf = s => { const a = [...s]; return a.length > 2 ? '' : a.map(c => 'U+' + c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')).join(' '); };
+
+/* ── 검색 ── 「하트 특수문자 복사」처럼 붙는 말은 떼고 찾는다 */
+const STOP = ['특수문자', '특수기호', '문자표', '단축키', '복사', '모음', '붙여넣기', '문자', '기호'];
+const flat = s => s.toLowerCase().replace(/\s+/g, '');
+const HAY = ALL.map(e => [flat(e[1]), flat(e[2]), flat(e[4][3] + e[4][2])]);
+function search(raw) {
+  const t = raw.trim(); if (!t) return [];
+  if (IDX.has(t)) return [IDX.get(t)];
+  const ch = [...t.replace(/\s+/g, '')];                        /* 문자를 그대로 붙여 넣었으면 그 문자를 보여 준다 */
+  if (ch.length && ch.length <= 12 && ch.every(c => !/[0-9a-z가-힣ㄱ-ㅎㅏ-ㅣ.\-+/]/i.test(c))) {
+    const u = []; ch.forEach(c => { if (c !== '\uFE0F' && !u.some(e => e[0] === c)) u.push(IDX.get(c) || IDX.get(c + '\uFE0F') || [c, '이름을 모르는 문자', '', 0, null]); }); return u;
+  }
+  let w = t.toLowerCase().split(/\s+/).map(x => { if (STOP.includes(x)) return x; let y = x; STOP.forEach(s => { const z = y.split(s).join(''); if (z) y = z; }); return y; });
+  const w2 = w.filter(x => !STOP.includes(x)); if (w2.length) w = w2; else if (w.every(x => x !== '기호')) return HOTL;
+  const out = [];
+  ALL.forEach((e, i) => {
+    const [n, k, g] = HAY[i]; let p = 0;
+    for (const x of w) { const v = n === x ? 0 : e[1].toLowerCase().split(' ').includes(x) ? 1 : e[2].toLowerCase().split(' ').includes(x) || n.startsWith(x) ? 2 : n.includes(x) ? 3 : (/^\d+$/.test(x) ? false : k.includes(x)) ? 4 : (x.length > 1 && g.includes(x)) ? 6 : -1; if (v < 0) return; p += v; }
+    out.push([p * 10000 + i, e]);
+  });
+  const seen = new Set();
+  return out.sort((a, b) => a[0] - b[0]).map(x => x[1]).filter(e => !seen.has(e[0]) && seen.add(e[0])).slice(0, 320);
+}
+
+/* ── 이 기기에 모양이 없는 문자 찾기 ── 없는 글자는 모두 같은 네모로 그려진다 */
+const TOFU = { cv: null, ref: null, memo: new Map() };
+function pix(s) {
+  if (!TOFU.cv) { TOFU.cv = document.createElement('canvas'); TOFU.cv.width = TOFU.cv.height = 32; TOFU.x = TOFU.cv.getContext('2d', { willReadFrequently: true }); }
+  const x = TOFU.x; x.clearRect(0, 0, 32, 32); x.font = '22px sans-serif'; x.textBaseline = 'middle'; x.fillStyle = '#000'; x.fillText(s, 3, 16);
+  const d = x.getImageData(0, 0, 32, 32).data; let h = 7, on = 0; for (let i = 3; i < d.length; i += 4) { h = (h * 31 + d[i]) | 0; if (d[i]) on++; } return on ? h : 0;
+}
+function missing(s) {
+  if ([...s].length !== 1) return false;
+  if (TOFU.memo.has(s)) return TOFU.memo.get(s);
+  let r = false; try { if (TOFU.ref === null) TOFU.ref = ['\u0378', '\u{1FFFE}'].map(pix); const v = pix(s); r = v === 0 || TOFU.ref.includes(v); } catch (e) { r = false; }
+  TOFU.memo.set(s, r); return r;
+}
+
+/* ── 그리기 ── */
+const MS = document.createElement('canvas').getContext('2d');
+const GF = '"Segoe UI Symbol","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
+function curList() {
+  if (ST.q.trim()) return search(ST.q);
+  if (ST.cat === 'hot') return HOTL;
+  if (ST.cat === 'fav' || ST.cat === 'rec') return ST[ST.cat].map(s => IDX.get(s) || [s, '내가 담은 문자', '', 0, null]);
+  const c = CATS.find(x => x[0] === ST.cat); return ALL.filter(e => e[4] === c);
+}
+function drawCats() {
+  const L = [['hot', '🔥', '많이 찾는']].concat(ST.fav.length ? [['fav', '⭐', '즐겨찾기']] : [], ST.rec.length ? [['rec', '🕘', '최근']] : [], CATS);
+  $('cats').innerHTML = L.map(c => '<button class="chip' + (!ST.q.trim() && c[0] === ST.cat ? ' on' : '') + '" type="button" data-v="' + c[0] + '" aria-pressed="' + (!ST.q.trim() && c[0] === ST.cat) + '"><i>' + esc(c[0] === 'face' ? '^_^' : c[1]) + '</i>' + c[2] + '</button>').join('');
+}
+function drawGrid() {
+  let L = curList(); const all = L.length; if (ST.safe) L = L.filter(e => e[3]);
+  const g = $('grid'), cols = Math.max(4, Math.floor((g.clientWidth + 6) / 54)), cw = (g.clientWidth + 6) / cols;
+  g.style.gridTemplateColumns = 'repeat(' + cols + ',minmax(0,1fr))';
+  let no = 0;
+  g.innerHTML = L.map(e => {
+    const n = [...e[0]].length, z = n < 3 ? 24 : 16; MS.font = z + 'px ' + GF;
+    const w = MS.measureText(e[0]).width + 18, sp = clamp(Math.ceil((w + 6) / cw), 1, cols), fit = Math.min(1, (sp * cw - 6 - 12) / (w - 18));
+    const m = missing(e[0]); if (m) no++;
+    return '<button class="sy' + (n >= 3 ? ' t' : '') + (m ? ' no' : '') + (ST.sel === e[0] ? ' on' : '') + '" type="button" data-c="' + esc(e[0]) + '" title="' + esc(e[1]) + '" aria-label="' + esc(e[1]) + '" style="grid-column:span ' + sp + (fit < 1 ? ';font-size:' + (z * fit).toFixed(1) + 'px' : '') + '">' + esc(e[0]) + '</button>';
+  }).join('');
+  const c = ST.q.trim() ? '「' + ST.q.trim() + '」 찾은 결과' : ST.cat === 'hot' ? '많이 찾는 문자' : ST.cat === 'fav' ? '즐겨찾기' : ST.cat === 'rec' ? '최근에 쓴 문자' : CATS.find(x => x[0] === ST.cat)[2];
+  $('gT').textContent = c; $('gN').textContent = L.length + '개';
+  const em = $('empty'); em.classList.toggle('hide', L.length > 0);
+  if (!L.length) em.textContent = all ? '기본 문자 가운데에는 없어요. 「기본 문자만」을 끄면 ' + all + '개가 나와요.' : '찾는 문자가 없어요. 「하트」, 「동그라미」, 「제곱」처럼 짧은 낱말로 찾아보세요.';
+  $('noN').classList.toggle('hide', !no); $('noN').textContent = no ? '흐리게 보이는 ' + no + '개는 이 기기에 모양이 없는 문자예요. 받는 쪽에서는 보일 수도 있어요.' : '';
+}
+function drawDock() {
+  const s = ST.sel, e = IDX.get(s) || [s, '이름을 모르는 문자', '', 0], n = [...s].length;
+  $('dg').textContent = n > 3 ? [...s].slice(0, 3).join('') + '…' : s; $('dg').classList.toggle('t', n > 2);
+  $('dn').textContent = e[1]; $('dk').textContent = howTo(s);
+  const cd = codeOf(s); $('dc').innerHTML = (e[3] ? '<span class="ok">✔ 기본 문자</span>' : '<span>기기마다 다르게 보여요</span>') + (cd ? '<span>' + cd + '</span>' : '');
+  const f = ST.fav.includes(s); $('dF').textContent = f ? '★' : '☆'; $('dF').setAttribute('aria-pressed', f); $('dF').setAttribute('aria-label', f ? '즐겨찾기 빼기' : '즐겨찾기 넣기');
+}
+function drawMode() {
+  $('md').querySelectorAll('.chip').forEach(b => { const on = b.dataset.v === ST.mode; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  $('dk2').classList.toggle('hide', ST.mode !== 'many');
+}
+function mark(s) { ST.sel = s; $('grid').querySelectorAll('.sy').forEach(b => b.classList.toggle('on', b.dataset.c === s)); $('dock').classList.remove('hide'); drawDock(); }
+function pick(s) {
+  mark(s);
+  const had = ST.rec.length; ST.rec = [s].concat(ST.rec.filter(x => x !== s)).slice(0, 40); store('rec', ST.rec); if (!had) drawCats();
+  if (ST.mode === 'many') {
+    const i = $('col'), a = i.selectionStart === null ? i.value.length : i.selectionStart, b = i.selectionEnd === null ? a : i.selectionEnd;
+    i.value = i.value.slice(0, a) + s + i.value.slice(b); i.setSelectionRange(a + s.length, a + s.length); i.scrollLeft = i.scrollWidth;
+  } else copyText(s, (([...s].length > 6) ? '' : s + '  ') + '복사했어요');
+}
+function setCat(v) { ST.cat = v; ST.q = ''; $('sIn').value = ''; $('sX').classList.add('hide'); drawCats(); drawGrid(); const b = $('cats').querySelector('.on'); if (b) $('cats').scrollLeft += b.getBoundingClientRect().left - $('cats').getBoundingClientRect().left - 40; }
+function setQ(v) { ST.q = v; $('sX').classList.toggle('hide', !v); drawCats(); drawGrid(); }
+function initFind() {
+  ST.fav = (store('fav') || []).filter(x => typeof x === 'string'); ST.rec = (store('rec') || []).filter(x => typeof x === 'string'); ST.sel = '※';
+  $('cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) setCat(b.dataset.v); });
+  $('grid').addEventListener('click', e => { const b = e.target.closest('.sy'); if (b) pick(b.dataset.c); });
+  $('sIn').addEventListener('input', () => setQ($('sIn').value));
+  $('sX').addEventListener('click', () => { $('sIn').value = ''; setQ(''); $('sIn').focus(); });
+  $('sH').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('sIn').value = b.textContent; setQ(b.textContent); } });
+  $('md').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { ST.mode = b.dataset.v; drawMode(); $('dock').classList.remove('hide'); } });
+  $('safe').addEventListener('change', () => { ST.safe = $('safe').checked; drawGrid(); });
+  $('dF').addEventListener('click', () => { const s = ST.sel, on = ST.fav.includes(s); ST.fav = on ? ST.fav.filter(x => x !== s) : ST.fav.concat(s); store('fav', ST.fav); const was = ST.cat === 'fav'; if (was && !ST.fav.length) ST.cat = 'hot'; drawCats(); if (was) drawGrid(); drawDock(); toast(on ? '즐겨찾기에서 뺐어요' : '즐겨찾기에 넣었어요', 1600); });
+  $('dg').addEventListener('click', () => copyText(ST.sel, '다시 복사했어요'));
+  $('cC').addEventListener('click', () => { const v = $('col').value; if (!v) { toast('먼저 위에서 문자를 눌러 모아 주세요.'); return; } copyText(v, '모은 글을 복사했어요'); });
+  $('cX').addEventListener('click', () => { $('col').value = ''; });
+  let wd = 0; window.addEventListener('resize', () => { const w = $('grid').clientWidth; if (w !== wd) { wd = w; drawGrid(); } });
+  drawCats(); drawMode(); drawGrid(); drawDock(); wd = $('grid').clientWidth;
+}
+
+/* ════════════════════════════════════════════════════════════
+   문구 꾸미기 · 공백 문자
+   ════════════════════════════════════════════════════════════ */
+const DECO = [
+  ['love', '하트·귀여움', ['♡ {t} ♡', '♥ {t} ♥', '♡₊˚ {t} ˚₊♡', 'ʚ♡ɞ {t} ʚ♡ɞ', '୨୧ {t} ୨୧', '꒰ {t} ꒱', '(ღ˘⌣˘ღ) {t} ♡', '₍ᐢ..ᐢ₎ {t} ♡', '♡´･ᴗ･`♡ {t}', '✿ {t} ✿', '❀ {t} ❀', '{t} (˶ˆᗜˆ˵)']],
+  ['star', '별·반짝', ['★ {t} ★', '☆ {t} ☆', '✦ {t} ✦', '✧ {t} ✧', '⋆｡˚ {t} ˚｡⋆', '✩₊ {t} ₊✩', '⊹ {t} ⊹', '✧*。{t} 。*✧', '━━ ✦ {t} ✦ ━━', '⟡ {t} ⟡', '☾ {t} ☽', '♬ {t} ♪']],
+  ['note', '공지·제목', ['【 {t} 】', '〖 {t} 〗', '「 {t} 」', '『 {t} 』', '《 {t} 》', '▶ {t}', '■ {t} ■', '◆ {t} ◆', '※ {t} ※', '☞ {t}', '✔ {t}', '▣ {t}', '◈ {t} ◈', '── {t} ──', '━━ {t} ━━', '→ {t} ←', '┏━━━━━━━━━━\n┃ {t}\n┗━━━━━━━━━━', '╭──────────\n {t}\n╰──────────', '═══════════\n  {t}\n═══════════', '▔▔▔▔▔▔▔▔▔▔\n {t}\n▁▁▁▁▁▁▁▁▁▁']],
+  ['chg', '글자 바꾸기', []]
+];
+const DC = { k: 'love' };
+const mapC = (s, f) => [...s].map(f).join('');
+const CHG = [
+  ['숫자·영어를 동그라미로', s => mapC(s.replace(/\d+/g, m => { const v = m.length < 3 ? +m : 99, d = c => c === '0' ? '⓪' : String.fromCodePoint(0x245F + +c); return m[0] !== '0' && v >= 1 && v <= 20 ? String.fromCodePoint(0x245F + v) : m[0] !== '0' && v <= 35 ? String.fromCodePoint(0x3250 + v - 20) : m[0] !== '0' && v <= 50 ? String.fromCodePoint(0x32B1 + v - 36) : mapC(m, d); }), c => /[A-Z]/.test(c) ? String.fromCodePoint(0x24B6 + c.charCodeAt(0) - 65) : /[a-z]/.test(c) ? String.fromCodePoint(0x24D0 + c.charCodeAt(0) - 97) : c)],
+  ['위 첨자', s => mapC(s, c => { const i = '0123456789+-n'.indexOf(c); return i < 0 ? c : [...'⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ'][i]; })],
+  ['아래 첨자', s => mapC(s, c => { const i = '0123456789+-'.indexOf(c); return i < 0 ? c : [...'₀₁₂₃₄₅₆₇₈₉₊₋'][i]; })],
+  ['전각(넓은 글자)', s => mapC(s, c => { const k = c.charCodeAt(0); return c === ' ' ? '\u3000' : k > 32 && k < 127 ? String.fromCharCode(k + 0xFEE0) : c; })],
+  ['한 칸씩 띄우기', s => [...s].filter(c => c !== ' ').join(' ')],
+  ['가운뎃점 넣기', s => [...s].filter(c => c !== ' ').join('·')],
+  ['하트 넣기', s => [...s].filter(c => c !== ' ').join('♡')]
+];
+const PRE = ['생일 축하해', '새해 복 많이 받으세요', '공지사항', '오늘도 화이팅', 'D-100'];
+function decoList() {
+  const t = $('dcIn').value.trim() || '생일 축하해';
+  if (DC.k === 'chg') return CHG.map(([n, f]) => [n, f(t)]).filter(x => x[1] !== t);
+  return DECO.find(d => d[0] === DC.k)[2].map(p => ['', p.split('{t}').join(t)]);
+}
+function drawDeco() {
+  $('dcK').innerHTML = DECO.map(d => '<button class="chip' + (d[0] === DC.k ? ' on' : '') + '" type="button" data-v="' + d[0] + '" aria-pressed="' + (d[0] === DC.k) + '">' + d[1] + '</button>').join('');
+  $('dcL').innerHTML = decoList().map(x => '<button class="dl" type="button" data-t="' + esc(x[1]) + '">' + (x[0] ? '<em>' + x[0] + '</em>' : '') + '<span>' + esc(x[1]) + '</span><b>복사</b></button>').join('');
+}
+/* 눈에 안 보이는 문자 — [문자, 이름, 어디에 쓰나] */
+const BL = [
+  ['\u3164', '한글 채움 문자', '빈 이름·빈 메시지에 가장 많이 쓰여요'],
+  ['\u2800', '점자 빈칸', '위 문자가 막히는 곳에서 써 보세요'],
+  ['\u00A0', '줄이 안 갈리는 공백', '낱말 사이가 다음 줄로 넘어가지 않게'],
+  ['\u3000', '전각 공백', '한글 한 글자 너비로 띄우기'],
+  ['\u200B', '폭 없는 공백', '티 안 나게 줄이 나뉠 자리 만들기']
+];
+const BK = { n: 1 };
+function drawBlank() {
+  $('blN').innerHTML = [1, 3, 5, 10].map(n => '<button class="chip' + (n === BK.n ? ' on' : '') + '" type="button" data-v="' + n + '" aria-pressed="' + (n === BK.n) + '">' + n + '칸</button>').join('');
+  $('blL').innerHTML = BL.map((b, i) => '<button class="bl" type="button" data-i="' + i + '"><span><b>' + b[1] + '</b><small>' + b[2] + '</small></span><em>복사</em></button>').join('');
+}
+function initDeco() {
+  $('dcP').innerHTML = PRE.map(p => '<button class="mini" type="button">' + p + '</button>').join('');
+  $('dcIn').addEventListener('input', drawDeco);
+  $('dcP').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('dcIn').value = b.textContent; drawDeco(); } });
+  $('dcK').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { DC.k = b.dataset.v; drawDeco(); } });
+  $('dcL').addEventListener('click', e => { const b = e.target.closest('.dl'); if (b) copyText(b.dataset.t, '꾸민 문구를 복사했어요'); });
+  $('blN').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { BK.n = +b.dataset.v; drawBlank(); } });
+  $('blL').addEventListener('click', e => { const b = e.target.closest('.bl'); if (b) copyText(BL[+b.dataset.i][0].repeat(BK.n), '공백 ' + BK.n + '칸을 복사했어요. 눈에 안 보이는 게 맞아요.'); });
+  drawDeco(); drawBlank();
+}
+
+/* ════════════════════════════════════════════════════════════
+   자음 + 한자 단축키 표 — 화면 표와 A4 한 장(PNG·PDF)
+   ════════════════════════════════════════════════════════════ */
+const KN = { 'ㄱ': '문장부호', 'ㄴ': '괄호·따옴표', 'ㄷ': '수학 기호', 'ㄹ': '단위·돈', 'ㅁ': '도형·화살표·하트', 'ㅂ': '표 그리는 선', 'ㅅ': '원문자 한글', 'ㅇ': '원문자 숫자·영어', 'ㅈ': '숫자·로마 숫자', 'ㅊ': '분수·첨자', 'ㅋ': '한글 낱자', 'ㅌ': '옛한글 낱자', 'ㅍ': '전각 영어', 'ㅎ': '그리스 문자', 'ㄲ': '유럽 글자', 'ㄸ': '히라가나', 'ㅃ': '가타카나', 'ㅆ': '러시아 글자' };
+const KT = { k: 'ㅁ' };
+const vis = c => c === '\u3000' ? '빈칸' : c === '\u00AD' ? '-' : c;
+function drawKey() {
+  $('kK').innerHTML = Object.keys(IME).map(k => '<button class="chip' + (k === KT.k ? ' on' : '') + '" type="button" data-v="' + k + '" aria-pressed="' + (k === KT.k) + '">' + k + '</button>').join('');
+  const L = [...IME[KT.k]]; let h = '';
+  $('kN').innerHTML = '<b>' + KT.k + ' → 한자 키</b> · ' + KN[KT.k] + ' ' + L.length + '개';
+  for (let p = 0; p * 9 < L.length; p++) {
+    h += '<div class="kr"><span class="kp">' + (p + 1) + '쪽</span>';
+    for (let i = 0; i < 9; i++) { const c = L[p * 9 + i]; h += c === undefined ? '<span></span>' : '<button type="button" data-c="' + esc(c) + '" aria-label="' + (p + 1) + '쪽 ' + (i + 1) + '번 ' + esc((IDX.get(c) || ['', vis(c)])[1]) + '"' + (vis(c) === '빈칸' ? ' class="s"' : '') + '><i>' + (i + 1) + '</i>' + esc(vis(c)) + '</button>'; }
+    h += '</div>';
+  }
+  $('kT').innerHTML = h;
+}
+const PF = '"Malgun Gothic","Segoe UI Symbol","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
+const PW = 2480, PH = 3508, PKS = ['ㄱ', 'ㄴ', 'ㄷ', 'ㄹ', 'ㅁ', 'ㅅ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅎ'];      /* A4 세로 300dpi */
+function rrect(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
+function drawPrint(cv, W) {
+  const k = W / PW; cv.width = W; cv.height = Math.round(PH * k);
+  const c = cv.getContext('2d'); c.scale(k, k); c.fillStyle = '#fff'; c.fillRect(0, 0, PW, PH);
+  const T = (s, x, y, z, w, f, a) => { c.font = w + ' ' + z + 'px ' + PF; c.fillStyle = f; c.textAlign = a || 'center'; c.textBaseline = 'middle'; c.fillText(s, x, y); };
+  const mx = 90, lw = 210, gap = 34, cw = (PW - mx * 2 - lw - gap) / 18, top = 420, bot = 130, sep = 14;
+  const rows = PKS.map(q => Math.ceil([...IME[q]].length / 18)), n = rows.reduce((a, b) => a + b, 0), rh = (PH - top - bot - sep * (PKS.length - 1)) / n;
+  T('특수문자 단축키 표', PW / 2, 128, 92, 800, '#2b1b66');
+  T('한글 자음을 치고 바로 한자 키를 누른 뒤, 쪽을 넘겨 번호를 누르세요 (윈도)', PW / 2, 226, 42, 700, '#5f5877');
+  for (let g = 0; g < 2; g++) for (let i = 0; i < 9; i++) { const x = mx + lw + g * (9 * cw + gap) + i * cw + cw / 2; T(String(i + 1), x, 366, 40, 800, '#6741d9'); }
+  T('왼쪽 쪽', mx + lw + 4.5 * cw, 306, 34, 700, '#5f5877'); T('오른쪽 쪽', mx + lw + gap + 13.5 * cw, 306, 34, 700, '#5f5877');
+  let y = top;
+  PKS.forEach((q, a) => {
+    const L = [...IME[q]], h = rows[a] * rh;
+    c.fillStyle = a % 2 ? '#faf8ff' : '#f1ecff'; rrect(c, mx - 12, y, PW - mx * 2 + 24, h, 18); c.fill();
+    T(q, mx + 46, y + (rows[a] > 1 ? h / 2 : rh / 2), 76, 800, '#6741d9');
+    for (let r = 0; r < rows[a]; r++) {
+      const last = r * 18 + 9 >= L.length; T((r * 2 + 1) + (last ? '' : '·' + (r * 2 + 2)) + '쪽', mx + lw - 16, y + r * rh + rh / 2, 30, 700, '#5f5877', 'right');
+      if (r) { c.strokeStyle = '#d9cff5'; c.lineWidth = 2; c.beginPath(); c.moveTo(mx + 96, y + r * rh); c.lineTo(PW - mx, y + r * rh); c.stroke(); }
+      for (let i = 0; i < 18; i++) { const s = L[r * 18 + i]; if (s === undefined) continue; const x = mx + lw + (i > 8 ? gap : 0) + i * cw + cw / 2, v = vis(s); T(v, x, y + r * rh + rh / 2, v === '빈칸' ? 26 : 56, 500, '#1f1a33'); }
+    }
+    y += h + sep;
+  });
+  T('쪽마다 9개씩 나옵니다. 「1·2쪽」 줄은 왼쪽 아홉 칸이 1쪽, 오른쪽 아홉 칸이 2쪽입니다. 윈도 한글 입력기 기준.', PW / 2, PH - 66, 34, 700, '#5f5877');
+  return cv;
+}
+async function pdfOf(cv) {
+  const enc = new TextEncoder(), parts = [], off = []; let len = 0;
+  const put = d => { const u = typeof d === 'string' ? enc.encode(d) : d; parts.push(u); len += u.length; };
+  const obj = (n, ...d) => { off[n] = len; put(n + ' 0 obj\n'); d.forEach(put); put('\nendobj\n'); };
+  const j = new Uint8Array(await (await canvasBlob(cv, 'image/jpeg', .92)).arrayBuffer()), s = 'q 595.28 0 0 841.89 0 0 cm /I Do Q';
+  put('%PDF-1.4\n%'); put(new Uint8Array([226, 227, 207, 211, 10]));
+  obj(1, '<</Type/Catalog/Pages 2 0 R>>');
+  obj(2, '<</Type/Pages/Count 1/Kids[3 0 R]>>');
+  obj(3, '<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>');
+  obj(4, '<</Type/XObject/Subtype/Image/Width ' + cv.width + '/Height ' + cv.height + '/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ' + j.length + '>>stream\n', j, '\nendstream');
+  obj(5, '<</Length ' + s.length + '>>stream\n' + s + '\nendstream');
+  const x = len;
+  put('xref\n0 6\n0000000000 65535 f \n'); for (let i = 1; i < 6; i++) put(String(off[i]).padStart(10, '0') + ' 00000 n \n');
+  put('trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n' + x + '\n%%EOF\n');
+  return new Blob(parts, { type: 'application/pdf' });
+}
+function initKey() {
+  $('kK').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { KT.k = b.dataset.v; drawKey(); } });
+  $('kT').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { const s = b.dataset.c; mark(s); copyText(s, vis(s) + '  복사했어요'); } });
+  const save = (id, f) => $(id).addEventListener('click', async () => {
+    const x = $(id); x.disabled = true;
+    try { await f(drawPrint(document.createElement('canvas'), PW)); } catch (q) { toast('저장하지 못했어요. 다시 눌러 주세요.', 3600); (window.__errs = window.__errs || []).push(String(q)); }
+    x.disabled = false;
+  });
+  save('btnPdf', async cv => { download(await pdfOf(cv), 'special_char_shortcut.pdf'); DONE.show('단축키 표를 A4 한 장 PDF로 저장했어요.', ['인쇄 창에서 용지는 <b>A4</b>, 방향은 <b>세로</b>를 고르세요.', '모니터 옆이나 책상 유리 밑에 두면 찾기 편해요.']); });
+  save('btnPng', async cv => { download(await canvasBlob(cv), 'special_char_shortcut.png'); DONE.show('단축키 표를 그림으로 저장했어요.', ['가로 2,480픽셀이라 확대해도 글씨가 또렷해요.']); });
+  drawKey();
+}
+
+/* ════════════════════════════════════════════════════════════
+   인앱 브라우저 (네이버·카카오톡 앱 안에서 열었을 때)
+
+   앱 안 화면은 OS 가 주는 WebView 인데 내려받기 기능이 없다. blob: 주소를 넘기면
+   아무 일도 일어나지 않고 끝난다(카카오 공식 안내: a[download] 는 안드로이드만,
+   iOS 는 data: 주소 방식). 서버가 없는 도구라 응답 헤더로 내려줄 수도 없다.
+     ① 저장은 blob: 대신 data: 주소로 시도한다
+     ② 시작하기 전에 창을 띄워 브라우저를 옮기게 한다 — 다 쓰고 나서 옮기면
+        내용을 다시 써야 한다(내용은 그 탭에만 보관)
+     ③ 아이폰은 사파리를 강제로 열 수 없어 주소 복사 + 메뉴 안내로 간다
+   ════════════════════════════════════════════════════════════ */
+const UA = navigator.userAgent || '';
+const IA = {
+  naver: /NAVER\(inapp/i.test(UA),
+  kakao: /KAKAOTALK/i.test(UA),
+  line: /\bLine\//i.test(UA),
+  ios: /iPhone|iPad|iPod/i.test(UA),
+  android: /Android/i.test(UA)
+};
+IA.on = IA.naver || IA.kakao || IA.line ||
+  /Instagram|FBAN|FBAV|FB_IAB|DaumApps|everytimeApp|band\/|KAKAOSTORY/i.test(UA) ||
+  (IA.android && /;\s*wv\)/i.test(UA));   /* 안드로이드 WebView 표시 */
+
+/* 다른 브라우저로 넘기기. 앱마다 길이 달라 순서대로 고른다 */
+function externalUrl() {
+  const url = location.href;
+  if (IA.kakao) return 'kakaotalk://web/openExternal?url=' + encodeURIComponent(url);
+  if (IA.line) return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'openExternalBrowser=1';
+  /* 안드로이드는 크롬을 직접 연다. 크롬이 없으면 fallback 주소로 되돌아온다 */
+  if (IA.android) return 'intent://' + url.replace(/^https?:\/\//i, '') +
+    '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+  return '';          /* 아이폰은 사파리를 강제로 열 수 없다 */
+}
+function copyAddr(guide) {
+  const url = location.href;
+  const done = () => toast(guide ? '주소를 복사했습니다. 사파리를 열고 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.' : '주소를 복사했습니다.', 5200);
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done, () => fallbackCopy(url, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(url, done);
+}
+function fallbackCopy(text, done) {
+  const t = document.createElement('textarea');
+  t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;left:-9999px;top:0';
+  document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length);
+  try { document.execCommand('copy'); done(); } catch (e) { toast('주소를 길게 눌러 복사해 주세요.', 4200); }
+  t.remove();
+}
+/* 앱 안에서는 blob: 이 통하지 않아 data: 주소로 바꿔 넘긴다.
+   data: 는 문자열이라 너무 크면 앱이 통째로 거부한다 — 상한을 둔다 */
+function downloadInApp(blob, name) {
+  const how = () => '위쪽 「' + $('iaGo').textContent + '」를 눌러 주세요.';
+  if (blob.size > 10 * 1024 * 1024) { toast('앱 안에서는 10MB가 넘는 파일을 저장할 수 없습니다. ' + how(), 5600); return; }
+  const go = href => {
+    const a = document.createElement('a');
+    a.href = href; a.download = name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+  const fr = new FileReader();
+  fr.onload = () => { try { go(fr.result); } catch (e) { /* 안내로 넘어간다 */ } };
+  fr.onerror = () => toast('앱 안에서는 저장이 막혀 있습니다. ' + how(), 5200);
+  fr.readAsDataURL(blob);
+}
+/* 앱 안에서 열렸으면 작성을 막고 창을 띄운다.
+   띠만 띄워 두면 다 채운 뒤에야 저장이 안 되는 걸 알게 되는데,
+   입력은 그 탭에만 있어서 브라우저를 옮기는 순간 처음부터 다시 써야 한다 */
+function initInApp() {
+  if (!IA.on) return;
+  const app = IA.naver ? '네이버 앱' : IA.kakao ? '카카오톡' : IA.line ? '라인' : '앱';
+  const copyOnly = IA.ios && !IA.kakao && !IA.line;   /* 아이폰은 사파리를 강제로 열 수 없다 */
+  /* 카카오·라인은 앱의 자체 통로(kakaotalk:// · openExternalBrowser)로 기본 브라우저가 열린다.
+     크롬을 콕 집어 여는 것은 안드로이드 intent:// 뿐이라 단추 문구와 순서를 나눈다 */
+  const chromeIntent = IA.android && !IA.kakao && !IA.line;
+
+  document.body.classList.add('inapp');
+  $('iaMsg').textContent = app + ' 안에서는 표 저장이 안 될 수 있어요.';
+  $('doneInapp').classList.remove('hide');
+
+  $('iaDesc').innerHTML = '<b>' + app + '</b> 안에서 열렸습니다. 찾기와 복사는 그대로 되지만, ' +
+    '<b>PDF·그림 저장은 되지 않을 수 있습니다.</b>';
+  const steps = copyOnly
+    ? ['아래 <b>주소 복사</b>를 누르세요.',
+       '오른쪽 아래 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르거나, <b>사파리</b> 주소창에 붙여 넣으세요.']
+    : chromeIntent
+      ? ['아래 <b>크롬에서 열기</b>를 누르세요.',
+         '크롬이 없으면 오른쪽 위 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.']
+      : ['아래 <b>다른 브라우저로 열기</b>를 누르세요.',
+         '열리지 않으면 ' + (IA.ios ? '화면의' : '오른쪽 위') + ' <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.'];
+  $('iaSteps').innerHTML = steps.map(s => '<li>' + s + '</li>').join('');
+  const label = copyOnly ? '주소 복사' : chromeIntent ? '크롬에서 열기' : '다른 브라우저로 열기';
+  $('iaGo').textContent = label;
+  $('iaGo2').textContent = label;
+  $('doneGo').textContent = label;
+  $('iaSub').textContent = copyOnly
+    ? '사파리에 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.'
+    : '찾기와 복사는 그대로 돼요. 단축키 표를 저장하려면 브라우저를 옮겨 주세요.';
+
+  /* 윗머리 띠를 ✕ 로 닫았으면 새로 고쳐도 띠는 다시 띄우지 않는다 */
+  let hidden = false;
+  try { hidden = sessionStorage.getItem('special_char.iahide') === '1'; } catch (e) { /* 무시 */ }
+  if (hidden) document.body.classList.remove('inapp');
+  /* 찾기와 복사는 앱 안에서도 된다 — 막는 창은 띄우지 않고, 저장은 data: 주소로 돌려 받는다(downloadInApp) */
+}
+/* 창이 떠 있는 동안에는 뒤쪽 입력칸을 아예 만지지 못하게 한다 */
+function lockInApp(on) {
+  document.body.classList.toggle('ia-lock', on);
+  const w = document.querySelector('.wrap');
+  if (on) w.setAttribute('inert', ''); else w.removeAttribute('inert');
+  if (!on) $('iaModal').blur();
+}
+/* 아이폰에서 주소를 복사했으면 창 안에서 바로 알려 준다 — 토스트는 창 위에 잠깐 떴다 사라진다 */
+function iaCopied() {
+  $('iaDesc').innerHTML = '주소를 <b>복사했습니다.</b> 이제 <b>사파리</b>를 열고 주소창에 붙여 넣으세요.';
+  $('iaSteps').innerHTML = '<li>홈 화면에서 <b>사파리</b>를 엽니다.</li>' +
+    '<li>주소창을 길게 눌러 <b>붙여넣기</b> 하세요.</li>' +
+    '<li>또는 이 화면 오른쪽 아래 <b>메뉴</b> → 「다른 브라우저로 열기」.</li>';
+}
+
+/* ════════════════════════════════════════════════════════════
+   광고 (카카오 애드핏) — 자리는 여기 한 곳에서만 만든다
+   · 한 화면 3곳 (애드핏 운영정책: 한 페이지 4개 초과 게재 금지 · 본문 320×100 은 두지 않는다)
+     모바일 ① 맨 위 320×50 ② 저장 완료 카드 300×250 ③ 하단 오버형 320×50
+     PC     ① 맨 위 320×50 ② 옆 칸 맨 위(공백 문자 위) 320×50 ③ 저장 완료 카드 300×250
+   · ins 는 자리마다 미리 만들어 두고 ba.min.js 는 맨 끝에 한 번만 부른다 —
+     애드핏 로더는 자기가 뜰 때 있는 ins 만 읽어서, 뒤늦게 넣은 ins 는 빈 채로 남는다
+   · 찾기·꾸미기·단축키 표·공백 문자 카드가 화면에 있는 동안, 앱 안 안내 창을 띄운 동안에는 오버형을 내려 둔다
+     (핵심 행동 중 광고 노출 금지 · 단추 옆 오클릭 방지)
+   · 저장 완료 광고는 창으로 덮지 않고 본문에 카드로 펼친다(「콘텐츠를 덮거나 가리는 영역에 광고 배치 금지」)
+   · 앱 안에서 막는 창이 떠 있으면 오버형을 올리지 않는다
+   ※ 단위 ID 는 애드핏에서 크기별로 따로 발급받아 아래 units 에만 적으면 된다.
+     DAN-XXXX… 로 남아 있는 자리는 점선 자리표시자만 그리고 요청은 보내지 않는다.
+     같은 ID 를 한 화면에 함께 뜨는 두 자리에 쓰면 두 번 노출되어 정책 위반이다. */
+const AD = {
+  /* 애드핏 배너 크기는 160×600 · 250×250 · 300×250 · 320×100 · 320×50 · 728×90 뿐인데,
+     이 도구는 그중 휴대폰에서도 들어가는 320×50 · 300×250 만 쓴다 */
+  units: {
+    /* 2026-12-17 NK2 가 단위 200개 한도에 차서, 사용자 결정으로 NK2 의 공통 단위(top·side_pc·done·anchor)를 여러 도구가 함께 쓴다 */
+    top:     { id: 'DAN-iqriIsImjUgXfTNf', w: 320, h: 50 },   /* 맨 위 · 모바일과 PC 크기가 같아 하나로 겸한다 */
+    side_pc: { id: 'DAN-bw9wMeKLR8jGkCwO', w: 320, h: 50 },   /* PC 옆 칸 맨 위(공백 문자 위) */
+    done:    { id: 'DAN-q3Y01x2Nm2smtG9V', w: 300, h: 250 },  /* 저장 완료 카드 */
+    anchor:  { id: 'DAN-rleDBrRRmQsRIal5', w: 320, h: 50 }    /* 모바일 하단 오버형 */
+  },
+
+  iframeOk: true,   /* iframe 안에서도 띄운다(다른 도구들과 같게). 끄려면 false */
+  popup: true,      /* 저장 완료 카드 */
+  overlay: true,    /* 하단 오버형 */
+  init() {
+    if (this.started) return;
+    this.started = true;
+    this.off = window.top !== window.self && !this.iframeOk;
+    this.pc = window.matchMedia('(min-width:980px)').matches;
+    if (this.off) { document.body.classList.add('no-ad'); return; }  /* 빈 자리가 남지 않게 접는다 */
+    this.put($('ad-top'), 'top');
+    if (this.pc) this.put($('ad-side'), 'side_pc');
+    /* 숨어 있는 자리(하단 오버형·저장 완료 카드)는 화면에 나온 다음에 부른다 —
+       안 보이는 동안 부르면 보는 사람 없이 노출만 잡히고, 애드핏도 「노출수를 인위적으로 늘리는 수단」을 금지한다 */
+    this.load();
+  },
+  /* 자리에 ins 를 만들어 둔다. 단위 ID 를 아직 안 넣었으면 점선 자리만 그리고 요청은 보내지 않는다.
+     높이는 min-height 로 — 내려온 광고가 적어 놓은 높이보다 길어도 잘리지 않게 */
+  put(box, key, preload) {
+    const u = this.units[key];
+    if (!box || !u || box.dataset.ad) return;
+    if (document.querySelectorAll('ins.kakao_ad_area').length >= 4) return;
+    box.dataset.ad = key;
+    box.style.width = u.w + 'px';
+    if (/XXXX/.test(u.id)) { box.style.height = u.h + 'px'; box.innerHTML = '<div class="ad-ph">광고 ' + u.w + ' × ' + u.h + '</div>'; return; }
+    box.style.minHeight = u.h + 'px';
+    /* 광고가 안 내려오면 빈 칸이 남는다 — 공식 콜백으로 접는다. 단위가 여럿이면 이름이 서로 달라야 한다 */
+    const fail = 'adNone_' + key;
+    window[fail] = () => {
+      box.classList.add('ad-none');
+      if (key === 'anchor') { this.closed = true; this.sync(); }
+      if (key === 'done') { const w = $('doneAd'); if (w) w.classList.add('ad-none'); }
+    };
+    const ins = document.createElement('ins');
+    ins.className = 'kakao_ad_area'; ins.style.display = 'none';
+    ins.setAttribute('data-ad-unit', u.id);
+    ins.setAttribute('data-ad-width', String(u.w));
+    ins.setAttribute('data-ad-height', String(u.h));
+    ins.setAttribute('data-ad-onfail', fail);
+    /* preload 를 켜면 애드핏이 「보이는 자리인가」 검사를 건너뛰고 0.7초마다 도는
+       preload 차례에 그려 넣는다 — 방금 펼친 자리를 바로 채우려고 쓴다 */
+    if (preload) ins.setAttribute('data-ad-preload', 'Y');
+    box.appendChild(ins);
+    this.need = true;
+  },
+  /* 숨어 있던 자리를 화면에 내놓은 뒤에 부른다. 기다리지 않게 render 도 한 번 찔러 준다 */
+  show(box, key) {
+    if (this.off || !this.started || !box || box.dataset.ad) return;
+    this.put(box, key, true);
+    this.load();
+    try {
+      const ins = box.querySelector('ins');
+      if (ins && window.adfit && typeof window.adfit.render === 'function') window.adfit.render(ins);
+    } catch (e) { /* 안 되면 0.7초 뒤 preload 차례가 채운다 */ }
+  },
+  load() {
+    if (!this.need || this.loaded) return;
+    this.loaded = true;
+    const s = document.createElement('script');
+    s.type = 'text/javascript'; s.async = true;
+    s.src = 'https://t1.kakaocdn.net/kas/static/ba.min.js';
+    document.body.appendChild(s);
+  },
+  onScreen(el) {
+    if (!el || el.classList.contains('hide')) return false;
+    const r = el.getBoundingClientRect();
+    return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
+  },
+  /* 하단 오버형 — 아래쪽 안내 글(입력 방법·깨질 때·자주 묻는 질문)을 읽는 구간에서만 올라온다.
+     찾기·꾸미기·단축키 표·공백 문자·완료 카드 가운데 하나라도 화면에 보이면 내린다. 앱 안 안내 창이 떠 있어도 내린다 */
+  sync() {
+    if (this.off || this.pc || !this.overlay || !this.started) return;
+    const modal = document.body.classList.contains('ia-lock');
+    const ae = document.activeElement;
+    const typing = !!(ae && ae.closest && ae.closest('#main') &&
+      (/^(SELECT|TEXTAREA)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && !/^(checkbox|radio|button|file|range|color)$/.test(ae.type))));
+    const working = WORK_CARDS.some(id => this.onScreen($(id)));
+    const show = !this.closed && !modal && !typing && !working && window.scrollY > 320;
+    const was = document.body.classList.contains('anch');
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    $('anchor').classList.toggle('on', show);
+    document.body.classList.toggle('anch', show);
+    /* 이미 맨 아래였으면 늘어난 여백만큼 다시 내려 마지막 줄이 바에 가리지 않게 */
+    if (show && !was && atBottom) window.scrollTo(0, document.documentElement.scrollHeight);
+    if (show) this.show($('ad-anchor'), 'anchor');
+  },
+  /* 파일을 저장하면 완료 카드를 펼치고 그쪽을 보여 준다 — 창으로 덮지 않는다 */
+  done(msg, steps) {
+    $('doneMsg').textContent = msg;
+    $('doneSteps').innerHTML = (steps || []).map(x => '<li>' + x + '</li>').join('');
+    $('doneCard').classList.remove('hide');
+    if (this.popup && !this.off) this.show($('ad-done'), 'done');
+    clearTimeout(this.goT);
+    this.goT = setTimeout(() => { $('doneCard').scrollIntoView({ behavior: 'smooth', block: 'center' }); this.sync(); }, 250);
+  },
+  hideDone() { $('doneCard').classList.add('hide'); this.sync(); }
+};
+/* 오버형을 내려 두는 카드 — 찾기·꾸미기·단축키 표·공백 문자·저장 완료. 고르고 고치는 동안에는 광고를 올리지 않는다 */
+const WORK_CARDS = ['findCard', 'decoCard', 'keyCard', 'blankCard', 'doneCard'];
+/* 저장 완료 카드 — DONE 으로 부른다 */
+const DONE = { show: (msg, steps) => AD.done(msg, steps), hide: () => AD.hideDone() };
+
+/* ════════════════════════════════════════════════════════════
+   시작 — 링크의 찾는 말(#q=하트)·갈래(#c=arrow) > 많이 찾는 문자
+   ════════════════════════════════════════════════════════════ */
+function goExternal() {
+  const u = externalUrl();
+  if (u) location.href = u; else { copyAddr(true); iaCopied(); }
+}
+function loadHash() {
+  let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+  const m = /^(q|c)=(.{1,30})$/.exec(h); if (!m) return;
+  if (m[1] === 'q') { $('sIn').value = m[2]; setQ(m[2]); } else if (CATS.some(c => c[0] === m[2])) setCat(m[2]);
+}
+function init() {
+  initInApp(); initFind(); initDeco(); initKey();
+  loadHash(); window.addEventListener('hashchange', loadHash);
+
+  $('iaGo').addEventListener('click', goExternal);
+  $('iaGo2').addEventListener('click', goExternal);
+  $('doneGo').addEventListener('click', goExternal);
+  $('doneX').addEventListener('click', () => DONE.hide());
+  $('iaStay').addEventListener('click', () => lockInApp(false));
+  $('iaX').addEventListener('click', () => { document.body.classList.remove('inapp'); try { sessionStorage.setItem('special_char.iahide', '1'); } catch (e) { /* 무시 */ } });
+
+  const adSync = () => AD.sync();
+  window.addEventListener('scroll', adSync, { passive: true });
+  window.addEventListener('resize', adSync);
+  document.addEventListener('focusin', adSync);
+  document.addEventListener('focusout', () => setTimeout(adSync, 60));
+  $('anchorX').addEventListener('click', () => { AD.closed = true; AD.sync(); });
+  AD.init();
+}
+window.addEventListener('error', e => { (window.__errs = window.__errs || []).push(String(e.message)); });
+init();
+</script>
+</body>
+</html>
